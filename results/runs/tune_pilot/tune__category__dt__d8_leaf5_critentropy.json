@@ -1,0 +1,28 @@
+{
+  "key": "tune__category__dt__d8_leaf5_critentropy",
+  "status": "ok",
+  "stage": "tune",
+  "task": "category",
+  "model": "dt",
+  "params": {
+    "max_depth": 8,
+    "min_samples_leaf": 5,
+    "criterion": "entropy"
+  },
+  "is_baseline": false,
+  "scaling": "none",
+  "n_train": 119000,
+  "n_eval": 21000,
+  "fit_s": 2.586251100000027,
+  "predict_s": 0.010177799999837589,
+  "score": 0.7524310807821476,
+  "convergence_warnings": 0,
+  "accuracy": 0.912952380952381,
+  "macro_precision": 0.730299992217371,
+  "macro_recall": 0.8439801961209639,
+  "macro_f1": 0.7524310807821476,
+  "weighted_precision": 0.9376635082169189,
+  "weighted_recall": 0.912952380952381,
+  "weighted_f1": 0.9206450711841393,
+  "finished_at": "2026-10-20 08:40:20"
+}

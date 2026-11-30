@@ -1,0 +1,16 @@
+true_class,predicted_class,count,share_of_true_class
+benign,recon-osscan,918,0.06506024096385542
+benign,dns_spoofing,499,0.03536498936924167
+benign,recon-portscan,472,0.03345145287030475
+benign,mitm-arpspoofing,470,0.03330970942593905
+mitm-arpspoofing,dns_spoofing,229,0.05800405268490375
+benign,recon-hostdiscovery,147,0.01041814316087881
+dns_spoofing,mitm-arpspoofing,134,0.058336961253809314
+recon-osscan,recon-portscan,131,0.10355731225296443
+recon-portscan,recon-osscan,128,0.12248803827751197
+mitm-arpspoofing,benign,126,0.031914893617021274
+dns_spoofing,benign,97,0.04222899434044406
+dns_spoofing,recon-hostdiscovery,95,0.0413582934262081
+mitm-arpspoofing,recon-portscan,94,0.023809523809523808
+benign,dictionarybruteforce,83,0.0058823529411764705
+recon-osscan,benign,81,0.06403162055335969

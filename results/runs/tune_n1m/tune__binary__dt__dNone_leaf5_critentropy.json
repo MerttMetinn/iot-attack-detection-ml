@@ -1,0 +1,26 @@
+{
+  "key": "tune__binary__dt__dNone_leaf5_critentropy",
+  "status": "ok",
+  "stage": "tune",
+  "task": "binary",
+  "model": "dt",
+  "params": {
+    "max_depth": null,
+    "min_samples_leaf": 5,
+    "criterion": "entropy"
+  },
+  "is_baseline": false,
+  "scaling": "none",
+  "n_train": 300000,
+  "n_eval": 105000,
+  "fit_s": 6.056705300000431,
+  "predict_s": 0.03496199999972305,
+  "score": 0.990186623184227,
+  "convergence_warnings": 0,
+  "accuracy": 0.9812,
+  "precision": 0.9946566791510612,
+  "recall": 0.9857565649466985,
+  "f1": 0.990186623184227,
+  "balanced_f1_macro": 0.8835174580990093,
+  "finished_at": "2026-10-20 10:01:46"
+}

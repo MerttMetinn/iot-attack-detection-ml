@@ -1,0 +1,16 @@
+true_class,predicted_class,records,share_of_true_class,true_category,predicted_category,same_category,model
+benign,recon-osscan,677,0.0479801559177888,benign,reconnaissance,False,Random Forest
+benign,dns_spoofing,390,0.027639971651311126,benign,infection,False,Random Forest
+benign,recon-portscan,250,0.01771793054571226,benign,reconnaissance,False,Random Forest
+mitm-arpspoofing,dns_spoofing,216,0.0547112462006079,infection,infection,True,Random Forest
+benign,mitm-arpspoofing,161,0.011410347271438696,benign,infection,False,Random Forest
+mitm-arpspoofing,benign,142,0.03596757852077001,infection,benign,False,Random Forest
+recon-osscan,recon-portscan,136,0.1075098814229249,reconnaissance,reconnaissance,True,Random Forest
+benign,recon-hostdiscovery,126,0.00892983699503898,benign,reconnaissance,False,Random Forest
+dns_spoofing,recon-hostdiscovery,124,0.053983456682629515,infection,reconnaissance,False,Random Forest
+recon-portscan,recon-osscan,106,0.10143540669856459,reconnaissance,reconnaissance,True,Random Forest
+mitm-arpspoofing,recon-hostdiscovery,81,0.020516717325227963,infection,reconnaissance,False,Random Forest
+dns_spoofing,mitm-arpspoofing,75,0.032651284283848496,infection,infection,True,Random Forest
+recon-osscan,benign,74,0.05849802371541502,reconnaissance,benign,False,Random Forest
+dns_spoofing,benign,64,0.027862429255550717,infection,benign,False,Random Forest
+mitm-arpspoofing,recon-osscan,62,0.015704154002026342,infection,reconnaissance,False,Random Forest

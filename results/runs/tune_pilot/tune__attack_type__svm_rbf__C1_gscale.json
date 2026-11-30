@@ -1,0 +1,27 @@
+{
+  "key": "tune__attack_type__svm_rbf__C1_gscale",
+  "status": "ok",
+  "stage": "tune",
+  "task": "attack_type",
+  "model": "svm_rbf",
+  "params": {
+    "C": 1,
+    "gamma": "scale"
+  },
+  "is_baseline": true,
+  "scaling": "log1p_standard",
+  "n_train": 20000,
+  "n_eval": 21000,
+  "fit_s": 3.585705599999983,
+  "predict_s": 19.843642300000056,
+  "score": 0.6277811773398517,
+  "convergence_warnings": 0,
+  "accuracy": 0.661,
+  "macro_precision": 0.6673075709317688,
+  "macro_recall": 0.6370671363495021,
+  "macro_f1": 0.6277811773398517,
+  "weighted_precision": 0.7105250805377429,
+  "weighted_recall": 0.661,
+  "weighted_f1": 0.6651537889860993,
+  "finished_at": "2026-10-20 08:34:41"
+}

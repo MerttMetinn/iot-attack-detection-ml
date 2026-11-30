@@ -1,0 +1,19 @@
+task,model,config,n_train,n_eval,fit_s,predict_s,predict_ms_per_sample,accuracy,precision,recall,f1,balanced_f1_macro,roc_auc,pr_auc,notes,model_key,macro_precision,macro_recall,macro_f1,weighted_precision,weighted_recall,weighted_f1
+binary,KNN,baseline,119000,21000,0.335,1.24,0.05905,0.970952,0.979011,0.991244,0.985089,0.712728,0.848759,0.990309,,knn,,,,,,
+binary,Decision Tree,baseline,119000,21000,1.348,0.008,0.00036,0.982714,0.990083,0.99208,0.99108,0.856246,0.845742,0.989908,,dt,,,,,,
+binary,"SVM (RBF SVC, OvO)",baseline,20000,21000,3.46,5.752,0.2739,0.861286,0.996862,0.859406,0.923044,0.610304,,,"fitted on a stratified subsample of 20,000 rows; train subsample 20,000 rows",svm_rbf,,,,,,
+binary,"SVM (LinearSVC, OvR)",baseline,119000,21000,4.516,0.01,0.00046,0.844286,0.996392,0.842188,0.912823,0.592269,0.943552,0.997948,"decision_function only, no probabilities",svm_linear,,,,,,
+binary,Random Forest,baseline,119000,21000,1.204,0.051,0.00241,0.986095,0.988445,0.997294,0.99285,0.870779,0.988957,0.999453,,rf,,,,,,
+binary,XGBoost (GPU),baseline,119000,21000,3.337,0.024,0.00112,0.987,0.990942,0.995671,0.993301,0.887188,0.994001,0.999798,"device=cuda, tree_method=hist",xgb,,,,,,
+category,KNN,baseline,119000,21000,0.344,1.084,0.05163,0.883857,,,,,,,,knn,0.697709,0.614201,0.626965,0.881182,0.883857,0.879774
+category,Decision Tree,baseline,119000,21000,1.999,0.01,0.00047,0.935571,,,,,,,,dt,0.810352,0.803366,0.806717,0.935362,0.935571,0.935439
+category,"SVM (RBF SVC, OvO)",baseline,20000,21000,4.028,8.576,0.4084,0.810095,,,,,,,"fitted on a stratified subsample of 20,000 rows; train subsample 20,000 rows",svm_rbf,0.601469,0.694115,0.582268,0.884392,0.810095,0.833105
+category,"SVM (LinearSVC, OvR)",baseline,119000,21000,33.831,0.011,0.00054,0.768095,,,,,,,"decision_function only, no probabilities",svm_linear,0.522168,0.585622,0.527056,0.795206,0.768095,0.774685
+category,Random Forest,baseline,119000,21000,1.471,0.052,0.0025,0.947286,,,,,,,,rf,0.919109,0.786752,0.832204,0.950589,0.947286,0.945486
+category,XGBoost (GPU),baseline,119000,21000,2.491,0.063,0.00298,0.954857,,,,,,,"device=cuda, tree_method=hist",xgb,0.891879,0.815686,0.844796,0.954826,0.954857,0.953736
+attack_type,KNN,baseline,119000,21000,0.358,1.051,0.05006,0.725905,,,,,,,,knn,0.69089,0.682679,0.682568,0.732442,0.725905,0.726076
+attack_type,Decision Tree,baseline,119000,21000,3.593,0.01,0.00048,0.888905,,,,,,,,dt,0.867186,0.869613,0.868207,0.889489,0.888905,0.889085
+attack_type,"SVM (RBF SVC, OvO)",baseline,20000,21000,4.109,22.439,1.06853,0.611429,,,,,,,"fitted on a stratified subsample of 20,000 rows; train subsample 20,000 rows",svm_rbf,0.622628,0.590602,0.565967,0.662401,0.611429,0.599488
+attack_type,"SVM (LinearSVC, OvR)",baseline,119000,21000,635.987,0.012,0.00057,0.56719,,,,,,,"decision_function only, no probabilities",svm_linear,0.545961,0.543189,0.508448,0.579169,0.56719,0.540016
+attack_type,Random Forest,baseline,119000,21000,2.378,0.144,0.00687,0.887381,,,,,,,,rf,0.876557,0.867256,0.870341,0.890739,0.887381,0.887907
+attack_type,XGBoost (GPU),baseline,119000,21000,10.466,0.365,0.01739,0.902286,,,,,,,"device=cuda, tree_method=hist",xgb,0.881466,0.879251,0.88005,0.902911,0.902286,0.902334

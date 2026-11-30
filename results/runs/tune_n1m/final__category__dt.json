@@ -1,0 +1,40 @@
+{
+  "key": "final__category__dt",
+  "status": "ok",
+  "stage": "final",
+  "tag": "n1m",
+  "task": "category",
+  "model": "dt",
+  "label": "Decision Tree",
+  "scaling": "none",
+  "params": {
+    "max_depth": null,
+    "min_samples_leaf": 1,
+    "criterion": "entropy"
+  },
+  "n_configs": 30,
+  "n_configs_failed": 0,
+  "tuning_rows": 300000,
+  "val_rows": 105000,
+  "val_score_tuned": 0.8131086509147746,
+  "val_score_baseline": 0.8130627098798563,
+  "baseline_params": {
+    "max_depth": null,
+    "min_samples_leaf": 1,
+    "criterion": "gini"
+  },
+  "n_train_final": 595000,
+  "n_test": 300000,
+  "fit_s": 12.490112899999076,
+  "predict_s": 0.12215410000135307,
+  "predict_ms_per_sample": 0.0004071803333378436,
+  "refit_on_full_train": true,
+  "accuracy": 0.9929233333333334,
+  "macro_precision": 0.7971144454213415,
+  "macro_recall": 0.8336920107151904,
+  "macro_f1": 0.8095533604945286,
+  "weighted_precision": 0.9940645321259003,
+  "weighted_recall": 0.9929233333333334,
+  "weighted_f1": 0.9931219260089647,
+  "finished_at": "2026-10-20 10:48:29"
+}

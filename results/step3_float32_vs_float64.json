@@ -1,0 +1,9 @@
+{
+  "rows": 5000000,
+  "unique_float64": 5000000,
+  "unique_float32": 3873389,
+  "dup_rows_float64": 0,
+  "dup_rows_float32": 1126611,
+  "pct_dup_float64": 0.0,
+  "pct_dup_float32": 22.5322
+}

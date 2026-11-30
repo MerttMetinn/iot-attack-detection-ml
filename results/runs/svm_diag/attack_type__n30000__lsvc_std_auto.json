@@ -1,0 +1,33 @@
+{
+  "key": "attack_type__n30000__lsvc_std_auto",
+  "status": "ok",
+  "task": "attack_type",
+  "variant": "lsvc_std_auto",
+  "description": "LinearSVC, StandardScaler, dual=auto (pilot baseline)",
+  "n_train": 30000,
+  "n_eval": 21000,
+  "fit_s": 102.90984789999993,
+  "predict_s": 0.011798800000065057,
+  "predict_ms_per_sample": 0.000561847619050717,
+  "convergence_warnings": 0,
+  "max_iter": 5000,
+  "tol": 0.0001,
+  "dual_param": "auto",
+  "n_iter_max": 2048,
+  "n_iter_mean": 2048.0,
+  "n_problems_at_max_iter": 0,
+  "accuracy": 0.5670952380952381,
+  "macro_precision": 0.5441791842486324,
+  "macro_recall": 0.5418544387632988,
+  "macro_f1": 0.5089299245810386,
+  "weighted_precision": 0.5772114018751491,
+  "weighted_recall": 0.5670952380952381,
+  "weighted_f1": 0.5407272901866482,
+  "pipeline": [
+    "imputer",
+    "scaler",
+    "model"
+  ],
+  "n_jobs": 8,
+  "finished_at": "2026-10-19 18:58:21"
+}

@@ -1,0 +1,41 @@
+{
+  "key": "final__binary__rf",
+  "status": "ok",
+  "stage": "final",
+  "tag": "n2m",
+  "task": "binary",
+  "model": "rf",
+  "label": "Random Forest",
+  "scaling": "none",
+  "params": {
+    "n_estimators": 300,
+    "max_depth": null,
+    "max_features": 0.5
+  },
+  "sample_weight": null,
+  "n_configs": 12,
+  "n_configs_failed": 0,
+  "tuning_rows": 300000,
+  "val_rows": 210000,
+  "val_score_tuned": 0.9936243596504911,
+  "val_score_baseline": 0.9931233736036491,
+  "baseline_params": {
+    "n_estimators": 100,
+    "max_depth": null,
+    "max_features": "sqrt"
+  },
+  "n_train_final": 1190000,
+  "n_test": 600000,
+  "fit_s": 260.8797058,
+  "predict_s": 1.1362092999997913,
+  "predict_ms_per_sample": 0.0018936821666663188,
+  "refit_on_full_train": true,
+  "accuracy": 0.9950316666666666,
+  "precision": 0.9951900450412949,
+  "recall": 0.9997439792452508,
+  "f1": 0.9974618143982644,
+  "balanced_f1_macro": 0.9403691859101233,
+  "roc_auc": 0.9994731022103198,
+  "pr_auc": 0.9999795226053689,
+  "finished_at": "2026-10-21 08:52:34"
+}

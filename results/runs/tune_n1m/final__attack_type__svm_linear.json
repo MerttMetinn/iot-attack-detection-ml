@@ -1,0 +1,36 @@
+{
+  "key": "final__attack_type__svm_linear",
+  "status": "ok",
+  "stage": "final",
+  "tag": "n1m",
+  "task": "attack_type",
+  "model": "svm_linear",
+  "label": "SVM (LinearSVC, OvR)",
+  "scaling": "quantile",
+  "params": {
+    "C": 0.1
+  },
+  "n_configs": 5,
+  "n_configs_failed": 0,
+  "tuning_rows": 595000,
+  "val_rows": 105000,
+  "val_score_tuned": 0.66599757269081,
+  "val_score_baseline": 0.6659774730927274,
+  "baseline_params": {
+    "C": 1
+  },
+  "n_train_final": 595000,
+  "n_test": 300000,
+  "fit_s": 184.70279980000123,
+  "predict_s": 1.5623725000004924,
+  "predict_ms_per_sample": 0.005207908333334975,
+  "refit_on_full_train": false,
+  "accuracy": 0.9436133333333333,
+  "macro_precision": 0.5885044011687488,
+  "macro_recall": 0.6808626965478806,
+  "macro_f1": 0.6025648910009948,
+  "weighted_precision": 0.9550584108446364,
+  "weighted_recall": 0.9436133333333333,
+  "weighted_f1": 0.9468077660468072,
+  "finished_at": "2026-10-20 10:55:45"
+}

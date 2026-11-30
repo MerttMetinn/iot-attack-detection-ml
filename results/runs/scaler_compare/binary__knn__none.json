@@ -1,0 +1,26 @@
+{
+  "key": "binary__knn__none",
+  "status": "ok",
+  "task": "binary",
+  "model_key": "knn",
+  "model": "KNN (k=5, euclidean)",
+  "scaling": "none",
+  "n_train": 119000,
+  "n_eval": 21000,
+  "fit_s": 0.2759323000000222,
+  "predict_s": 1.8951426999997238,
+  "predict_ms_per_sample": 0.09024489047617733,
+  "selection_metric": "f1",
+  "score": 0.9877285616505329,
+  "convergence_warnings": 0,
+  "accuracy": 0.9760952380952381,
+  "precision": 0.9816812439261419,
+  "recall": 0.9938508461235734,
+  "f1": 0.9877285616505329,
+  "balanced_f1_macro": 0.7640108009717865,
+  "pipeline": [
+    "imputer",
+    "model"
+  ],
+  "finished_at": "2026-10-19 19:47:10"
+}

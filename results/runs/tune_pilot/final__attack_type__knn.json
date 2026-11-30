@@ -1,0 +1,40 @@
+{
+  "key": "final__attack_type__knn",
+  "status": "ok",
+  "stage": "final",
+  "tag": "pilot",
+  "task": "attack_type",
+  "model": "knn",
+  "label": "KNN",
+  "scaling": "quantile",
+  "params": {
+    "n_neighbors": 7,
+    "metric": "manhattan",
+    "weights": "distance"
+  },
+  "n_configs": 16,
+  "n_configs_failed": 0,
+  "tuning_rows": 119000,
+  "val_rows": 21000,
+  "val_score_tuned": 0.7475511643754849,
+  "val_score_baseline": 0.7247397308398982,
+  "baseline_params": {
+    "n_neighbors": 5,
+    "metric": "euclidean",
+    "weights": "uniform"
+  },
+  "n_train_final": 119000,
+  "n_test": 60000,
+  "fit_s": 0.8661293999994086,
+  "predict_s": 22.455825600000026,
+  "predict_ms_per_sample": 0.37426376000000044,
+  "refit_on_full_train": false,
+  "accuracy": 0.9495333333333333,
+  "macro_precision": 0.6770459239256454,
+  "macro_recall": 0.7448299325626629,
+  "macro_f1": 0.6899806663779848,
+  "weighted_precision": 0.9578037995231442,
+  "weighted_recall": 0.9495333333333333,
+  "weighted_f1": 0.9523123236834242,
+  "finished_at": "2026-10-20 09:27:49"
+}

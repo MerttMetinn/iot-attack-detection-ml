@@ -1,0 +1,29 @@
+{
+  "key": "tune__attack_type__rf__n300_d30_mfsqrt",
+  "status": "ok",
+  "stage": "tune",
+  "task": "attack_type",
+  "model": "rf",
+  "sample_weight": null,
+  "params": {
+    "n_estimators": 300,
+    "max_depth": 30,
+    "max_features": "sqrt"
+  },
+  "is_baseline": false,
+  "scaling": "none",
+  "n_train": 300000,
+  "n_eval": 210000,
+  "fit_s": 37.00820659999954,
+  "predict_s": 2.8806966000011016,
+  "score": 0.8530882958685334,
+  "convergence_warnings": 0,
+  "accuracy": 0.9391142857142857,
+  "macro_precision": 0.9307592928208426,
+  "macro_recall": 0.8235687894564897,
+  "macro_f1": 0.8530882958685334,
+  "weighted_precision": 0.9407540065084868,
+  "weighted_recall": 0.9391142857142857,
+  "weighted_f1": 0.9377722870239088,
+  "finished_at": "2026-10-20 16:31:40"
+}

@@ -1,0 +1,40 @@
+{
+  "key": "final__binary__knn",
+  "status": "ok",
+  "stage": "final",
+  "tag": "n1m",
+  "task": "binary",
+  "model": "knn",
+  "label": "KNN",
+  "scaling": "quantile",
+  "params": {
+    "n_neighbors": 11,
+    "metric": "manhattan",
+    "weights": "distance"
+  },
+  "n_configs": 16,
+  "n_configs_failed": 0,
+  "tuning_rows": 595000,
+  "val_rows": 105000,
+  "val_score_tuned": 0.9865530620908902,
+  "val_score_baseline": 0.984889363258126,
+  "baseline_params": {
+    "n_neighbors": 5,
+    "metric": "euclidean",
+    "weights": "uniform"
+  },
+  "n_train_final": 595000,
+  "n_test": 300000,
+  "fit_s": 4.498776299999008,
+  "predict_s": 688.9841625999998,
+  "predict_ms_per_sample": 2.2966138753333327,
+  "refit_on_full_train": false,
+  "accuracy": 0.9897733333333333,
+  "precision": 0.9905371744192343,
+  "recall": 0.9990715075713096,
+  "f1": 0.9947860371843241,
+  "balanced_f1_macro": 0.8649232431172053,
+  "roc_auc": 0.979610489355954,
+  "pr_auc": 0.9990447010076813,
+  "finished_at": "2026-10-20 11:35:37"
+}

@@ -1,0 +1,38 @@
+{
+  "key": "final__category__svm_rbf",
+  "status": "ok",
+  "stage": "final",
+  "tag": "n1m",
+  "task": "category",
+  "model": "svm_rbf",
+  "label": "SVM (RBF SVC, OvO)",
+  "scaling": "log1p_standard",
+  "params": {
+    "C": 10,
+    "gamma": "scale"
+  },
+  "n_configs": 16,
+  "n_configs_failed": 0,
+  "tuning_rows": 20000,
+  "val_rows": 105000,
+  "val_score_tuned": 0.6344766863458261,
+  "val_score_baseline": 0.6139228901413484,
+  "baseline_params": {
+    "C": 1,
+    "gamma": "scale"
+  },
+  "n_train_final": 20000,
+  "n_test": 300000,
+  "fit_s": 1.8874668999997084,
+  "predict_s": 73.24235159999989,
+  "predict_ms_per_sample": 0.24414117199999963,
+  "refit_on_full_train": false,
+  "accuracy": 0.98796,
+  "macro_precision": 0.6239586531297826,
+  "macro_recall": 0.6738245374496454,
+  "macro_f1": 0.6390275522379737,
+  "weighted_precision": 0.9893426654813906,
+  "weighted_recall": 0.98796,
+  "weighted_f1": 0.9885561073660183,
+  "finished_at": "2026-10-20 11:08:23"
+}

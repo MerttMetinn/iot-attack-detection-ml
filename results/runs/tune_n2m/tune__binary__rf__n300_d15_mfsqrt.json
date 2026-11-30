@@ -1,0 +1,27 @@
+{
+  "key": "tune__binary__rf__n300_d15_mfsqrt",
+  "status": "ok",
+  "stage": "tune",
+  "task": "binary",
+  "model": "rf",
+  "sample_weight": null,
+  "params": {
+    "n_estimators": 300,
+    "max_depth": 15,
+    "max_features": "sqrt"
+  },
+  "is_baseline": false,
+  "scaling": "none",
+  "n_train": 300000,
+  "n_eval": 210000,
+  "fit_s": 16.8059734999988,
+  "predict_s": 0.42950659999769414,
+  "score": 0.984962859772381,
+  "convergence_warnings": 0,
+  "accuracy": 0.9715238095238096,
+  "precision": 0.9978956915175478,
+  "recall": 0.972360960788013,
+  "f1": 0.984962859772381,
+  "balanced_f1_macro": 0.8585088516981808,
+  "finished_at": "2026-10-20 16:19:50"
+}

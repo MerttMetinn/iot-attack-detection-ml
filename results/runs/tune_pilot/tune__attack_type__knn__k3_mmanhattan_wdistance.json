@@ -1,0 +1,28 @@
+{
+  "key": "tune__attack_type__knn__k3_mmanhattan_wdistance",
+  "status": "ok",
+  "stage": "tune",
+  "task": "attack_type",
+  "model": "knn",
+  "params": {
+    "n_neighbors": 3,
+    "metric": "manhattan",
+    "weights": "distance"
+  },
+  "is_baseline": false,
+  "scaling": "quantile",
+  "n_train": 119000,
+  "n_eval": 21000,
+  "fit_s": 0.8891343999998753,
+  "predict_s": null,
+  "shared_neighbor_search_s": 9.967091900000014,
+  "score": 0.7416997584269163,
+  "accuracy": 0.7798095238095238,
+  "macro_precision": 0.7425967275645308,
+  "macro_recall": 0.7413645279794567,
+  "macro_f1": 0.7416997584269163,
+  "weighted_precision": 0.7801138848192288,
+  "weighted_recall": 0.7798095238095238,
+  "weighted_f1": 0.7797017763901335,
+  "finished_at": "2026-10-20 08:36:01"
+}

@@ -1,0 +1,38 @@
+{
+  "key": "final__binary__svm_rbf",
+  "status": "ok",
+  "stage": "final",
+  "tag": "pilot",
+  "task": "binary",
+  "model": "svm_rbf",
+  "label": "SVM (RBF SVC, OvO)",
+  "scaling": "log1p_standard",
+  "params": {
+    "C": 100,
+    "gamma": 0.5
+  },
+  "n_configs": 16,
+  "n_configs_failed": 0,
+  "tuning_rows": 20000,
+  "val_rows": 21000,
+  "val_score_tuned": 0.9840017639708944,
+  "val_score_baseline": 0.9441135339514166,
+  "baseline_params": {
+    "C": 1,
+    "gamma": "scale"
+  },
+  "n_train_final": 20000,
+  "n_test": 60000,
+  "fit_s": 3.802423600000111,
+  "predict_s": 15.359836600000563,
+  "predict_ms_per_sample": 0.25599727666667604,
+  "refit_on_full_train": false,
+  "accuracy": 0.9853666666666666,
+  "precision": 0.9861202351474725,
+  "recall": 0.9990784511152448,
+  "f1": 0.9925570513037876,
+  "balanced_f1_macro": 0.7806596651410883,
+  "roc_auc": 0.8371226266622185,
+  "pr_auc": 0.9808918175687453,
+  "finished_at": "2026-10-20 09:24:48"
+}

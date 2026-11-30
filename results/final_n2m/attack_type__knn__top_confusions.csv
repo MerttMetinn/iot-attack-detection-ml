@@ -1,0 +1,16 @@
+true_class,predicted_class,count,share_of_true_class
+benign,recon-osscan,1874,0.13281360737065911
+ddos-udp_flood,dos-udp_flood,1028,0.014773298843141481
+ddos-syn_flood,dos-syn_flood,765,0.014677948540839232
+benign,recon-portscan,682,0.04833451452870305
+ddos-tcp_flood,dos-tcp_flood,588,0.010164744930592771
+benign,dns_spoofing,547,0.03876683203401843
+mirai-greeth_flood,mirai-greip_flood,528,0.0413404321954275
+benign,mitm-arpspoofing,519,0.03678242381289865
+dos-udp_flood,ddos-udp_flood,405,0.00947523571111059
+mitm-arpspoofing,benign,389,0.09853090172239108
+dos-syn_flood,ddos-syn_flood,370,0.014181135257368442
+dos-tcp_flood,ddos-tcp_flood,348,0.010141633152649064
+ddos-synonymousip_flood,ddos-syn_flood,308,0.006668831871819855
+mitm-arpspoofing,dns_spoofing,288,0.0729483282674772
+recon-osscan,recon-portscan,278,0.21976284584980238

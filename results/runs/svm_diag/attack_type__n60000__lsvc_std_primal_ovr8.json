@@ -1,0 +1,33 @@
+{
+  "key": "attack_type__n60000__lsvc_std_primal_ovr8",
+  "status": "ok",
+  "task": "attack_type",
+  "variant": "lsvc_std_primal_ovr8",
+  "description": "LinearSVC, StandardScaler, dual=False, OvR n_jobs=8",
+  "n_train": 60000,
+  "n_eval": 21000,
+  "fit_s": 46.49719379999988,
+  "predict_s": 0.0468258999999307,
+  "predict_ms_per_sample": 0.002229804761901462,
+  "convergence_warnings": 0,
+  "max_iter": 5000,
+  "tol": 0.0001,
+  "dual_param": "False",
+  "n_iter_max": 3094,
+  "n_iter_mean": 205.0,
+  "n_problems_at_max_iter": 0,
+  "accuracy": 0.5678095238095238,
+  "macro_precision": 0.551737603022915,
+  "macro_recall": 0.5427150855199258,
+  "macro_f1": 0.5312479782592964,
+  "weighted_precision": 0.5880917865415495,
+  "weighted_recall": 0.5678095238095238,
+  "weighted_f1": 0.5642595005163,
+  "pipeline": [
+    "imputer",
+    "scaler",
+    "model"
+  ],
+  "n_jobs": 8,
+  "finished_at": "2026-10-19 19:09:47"
+}

@@ -1,0 +1,28 @@
+{
+  "key": "tune__category__knn__k7_mmanhattan_wdistance",
+  "status": "ok",
+  "stage": "tune",
+  "task": "category",
+  "model": "knn",
+  "params": {
+    "n_neighbors": 7,
+    "metric": "manhattan",
+    "weights": "distance"
+  },
+  "is_baseline": false,
+  "scaling": "quantile",
+  "n_train": 595000,
+  "n_eval": 105000,
+  "fit_s": 4.438634399999501,
+  "predict_s": null,
+  "shared_neighbor_search_s": 192.88376249999965,
+  "score": 0.6931204931226835,
+  "accuracy": 0.9334571428571429,
+  "macro_precision": 0.7702211432270362,
+  "macro_recall": 0.6793362757813665,
+  "macro_f1": 0.6931204931226835,
+  "weighted_precision": 0.933409630363076,
+  "weighted_recall": 0.9334571428571429,
+  "weighted_f1": 0.9328164483402359,
+  "finished_at": "2026-10-20 09:35:28"
+}

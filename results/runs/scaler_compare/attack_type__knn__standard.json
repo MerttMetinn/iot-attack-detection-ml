@@ -1,0 +1,29 @@
+{
+  "key": "attack_type__knn__standard",
+  "status": "ok",
+  "task": "attack_type",
+  "model_key": "knn",
+  "model": "KNN (k=5, euclidean)",
+  "scaling": "standard",
+  "n_train": 119000,
+  "n_eval": 21000,
+  "fit_s": 0.43636419999995724,
+  "predict_s": 1.9504658999999265,
+  "predict_ms_per_sample": 0.09287932857142507,
+  "selection_metric": "macro_f1",
+  "score": 0.6825683730567432,
+  "convergence_warnings": 0,
+  "accuracy": 0.7259047619047619,
+  "macro_precision": 0.6908898271553559,
+  "macro_recall": 0.6826788775326713,
+  "macro_f1": 0.6825683730567432,
+  "weighted_precision": 0.7324419378747907,
+  "weighted_recall": 0.7259047619047619,
+  "weighted_f1": 0.726076249809718,
+  "pipeline": [
+    "imputer",
+    "scaler",
+    "model"
+  ],
+  "finished_at": "2026-10-20 08:15:09"
+}

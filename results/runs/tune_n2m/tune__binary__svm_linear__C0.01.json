@@ -1,0 +1,25 @@
+{
+  "key": "tune__binary__svm_linear__C0.01",
+  "status": "ok",
+  "stage": "tune",
+  "task": "binary",
+  "model": "svm_linear",
+  "sample_weight": null,
+  "params": {
+    "C": 0.01
+  },
+  "is_baseline": false,
+  "scaling": "quantile",
+  "n_train": 1190000,
+  "n_eval": 210000,
+  "fit_s": 58.862946100001864,
+  "predict_s": 0.9515315999997256,
+  "score": 0.9118239394413878,
+  "convergence_warnings": 0,
+  "accuracy": 0.8444666666666667,
+  "precision": 0.9992781065088757,
+  "recall": 0.8384454219583155,
+  "f1": 0.9118239394413878,
+  "balanced_f1_macro": 0.6265384067341262,
+  "finished_at": "2026-10-20 15:13:09"
+}

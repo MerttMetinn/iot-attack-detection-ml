@@ -1,0 +1,28 @@
+{
+  "key": "tune__binary__xgb__n200_d10_lr0.1_l21",
+  "status": "ok",
+  "stage": "tune",
+  "task": "binary",
+  "model": "xgb",
+  "sample_weight": "balanced",
+  "params": {
+    "n_estimators": 200,
+    "max_depth": 10,
+    "learning_rate": 0.1,
+    "reg_lambda": 1
+  },
+  "is_baseline": false,
+  "scaling": "none",
+  "n_train": 300000,
+  "n_eval": 105000,
+  "fit_s": 3.273434599999746,
+  "predict_s": 0.10138789999837172,
+  "score": 0.9900180492815189,
+  "convergence_warnings": 0,
+  "accuracy": 0.9809333333333333,
+  "precision": 0.9974581294645997,
+  "recall": 0.982688139049184,
+  "f1": 0.9900180492815189,
+  "balanced_f1_macro": 0.8889484185801534,
+  "finished_at": "2026-10-20 13:12:45"
+}

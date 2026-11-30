@@ -1,0 +1,28 @@
+{
+  "key": "tune__category__knn__k11_meuclidean_wuniform",
+  "status": "ok",
+  "stage": "tune",
+  "task": "category",
+  "model": "knn",
+  "params": {
+    "n_neighbors": 11,
+    "metric": "euclidean",
+    "weights": "uniform"
+  },
+  "is_baseline": false,
+  "scaling": "quantile",
+  "n_train": 1190000,
+  "n_eval": 210000,
+  "fit_s": 10.01121879999846,
+  "predict_s": null,
+  "shared_neighbor_search_s": 164.21443780000118,
+  "score": 0.6739940111629601,
+  "accuracy": 0.936747619047619,
+  "macro_precision": 0.7718490506921895,
+  "macro_recall": 0.6663685599003648,
+  "macro_f1": 0.6739940111629601,
+  "weighted_precision": 0.9378799199350051,
+  "weighted_recall": 0.936747619047619,
+  "weighted_f1": 0.936340707529787,
+  "finished_at": "2026-10-20 14:55:25"
+}

@@ -1,0 +1,26 @@
+{
+  "key": "tune__binary__rf__n300_d30_mf0.5",
+  "status": "ok",
+  "stage": "tune",
+  "task": "binary",
+  "model": "rf",
+  "params": {
+    "n_estimators": 300,
+    "max_depth": 30,
+    "max_features": 0.5
+  },
+  "is_baseline": false,
+  "scaling": "none",
+  "n_train": 119000,
+  "n_eval": 21000,
+  "fit_s": 16.68928599999981,
+  "predict_s": 0.09809889999996813,
+  "score": 0.9928603082377271,
+  "convergence_warnings": 0,
+  "accuracy": 0.9861904761904762,
+  "precision": 0.993790044356826,
+  "recall": 0.9919323101141283,
+  "f1": 0.9928603082377271,
+  "balanced_f1_macro": 0.8915097489090227,
+  "finished_at": "2026-10-20 08:45:20"
+}

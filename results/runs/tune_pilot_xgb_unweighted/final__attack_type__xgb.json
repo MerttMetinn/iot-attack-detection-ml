@@ -1,0 +1,42 @@
+{
+  "key": "final__attack_type__xgb",
+  "status": "ok",
+  "stage": "final",
+  "tag": "pilot",
+  "task": "attack_type",
+  "model": "xgb",
+  "label": "XGBoost (GPU)",
+  "scaling": "none",
+  "params": {
+    "n_estimators": 200,
+    "max_depth": 10,
+    "learning_rate": 0.1,
+    "reg_lambda": 10
+  },
+  "n_configs": 16,
+  "n_configs_failed": 0,
+  "tuning_rows": 119000,
+  "val_rows": 21000,
+  "val_score_tuned": 0.8862954280023919,
+  "val_score_baseline": 0.880050280533944,
+  "baseline_params": {
+    "n_estimators": 200,
+    "max_depth": 6,
+    "learning_rate": 0.3,
+    "reg_lambda": 1
+  },
+  "n_train_final": 119000,
+  "n_test": 60000,
+  "fit_s": 23.528692099999716,
+  "predict_s": 0.4752754000001005,
+  "predict_ms_per_sample": 0.007921256666668342,
+  "refit_on_full_train": false,
+  "accuracy": 0.9903333333333333,
+  "macro_precision": 0.8580006912617636,
+  "macro_recall": 0.8924403346681714,
+  "macro_f1": 0.8665724664498784,
+  "weighted_precision": 0.992121108413494,
+  "weighted_recall": 0.9903333333333333,
+  "weighted_f1": 0.9908731062698835,
+  "finished_at": "2026-10-20 09:03:10"
+}

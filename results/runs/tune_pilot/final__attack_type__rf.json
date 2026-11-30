@@ -1,0 +1,40 @@
+{
+  "key": "final__attack_type__rf",
+  "status": "ok",
+  "stage": "final",
+  "tag": "pilot",
+  "task": "attack_type",
+  "model": "rf",
+  "label": "Random Forest",
+  "scaling": "none",
+  "params": {
+    "n_estimators": 100,
+    "max_depth": null,
+    "max_features": 0.5
+  },
+  "n_configs": 12,
+  "n_configs_failed": 0,
+  "tuning_rows": 119000,
+  "val_rows": 21000,
+  "val_score_tuned": 0.8907844415855865,
+  "val_score_baseline": 0.8703409150785086,
+  "baseline_params": {
+    "n_estimators": 100,
+    "max_depth": null,
+    "max_features": "sqrt"
+  },
+  "n_train_final": 119000,
+  "n_test": 60000,
+  "fit_s": 12.999159099999815,
+  "predict_s": 0.21784329999991314,
+  "predict_ms_per_sample": 0.003630721666665219,
+  "refit_on_full_train": false,
+  "accuracy": 0.9899,
+  "macro_precision": 0.8485725423671059,
+  "macro_recall": 0.8945972366310938,
+  "macro_f1": 0.8638235697835406,
+  "weighted_precision": 0.9918638689338964,
+  "weighted_recall": 0.9899,
+  "weighted_f1": 0.9905484470446518,
+  "finished_at": "2026-10-20 09:24:11"
+}

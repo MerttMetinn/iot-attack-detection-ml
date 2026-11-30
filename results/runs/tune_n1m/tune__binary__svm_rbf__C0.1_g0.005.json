@@ -1,0 +1,25 @@
+{
+  "key": "tune__binary__svm_rbf__C0.1_g0.005",
+  "status": "ok",
+  "stage": "tune",
+  "task": "binary",
+  "model": "svm_rbf",
+  "params": {
+    "C": 0.1,
+    "gamma": 0.005
+  },
+  "is_baseline": false,
+  "scaling": "log1p_standard",
+  "n_train": 20000,
+  "n_eval": 105000,
+  "fit_s": 4.019215199999962,
+  "predict_s": 32.135127000000466,
+  "score": 0.9107381249730847,
+  "convergence_warnings": 0,
+  "accuracy": 0.8420761904761904,
+  "precision": 0.9982770625095883,
+  "recall": 0.8373140385433885,
+  "f1": 0.9107381249730847,
+  "balanced_f1_macro": 0.6132181876103455,
+  "finished_at": "2026-10-20 10:04:46"
+}

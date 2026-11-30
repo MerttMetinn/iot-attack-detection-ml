@@ -1,0 +1,46 @@
+{
+  "recorded_at_utc": "2026-10-19T14:32:05+00:00",
+  "python": {
+    "version": "3.14.3",
+    "implementation": "CPython",
+    "executable": "C:\\Users\\Mert Metin\\Desktop\\homework_cybersecurity\\.venv\\Scripts\\python.exe"
+  },
+  "os": {
+    "system": "Windows",
+    "release": "11",
+    "version": "10.0.26200",
+    "machine": "AMD64"
+  },
+  "cpu": {
+    "processor": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+    "physical_cores": 16,
+    "logical_cores": 32,
+    "max_mhz": 2401.0
+  },
+  "packages": {
+    "pandas": "3.0.6",
+    "numpy": "2.5.4",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1",
+    "pyarrow": "26.0.0",
+    "xgboost": "3.4.1",
+    "imbalanced-learn": "0.14.2",
+    "matplotlib": "3.11.2",
+    "seaborn": "0.13.2",
+    "joblib": "1.6.0",
+    "tqdm": "4.70.1",
+    "psutil": "7.2.2",
+    "notebook": "7.6.3",
+    "ipykernel": "7.4.0"
+  },
+  "memory": {
+    "total_gb": 31.3,
+    "available_gb": 13.84
+  },
+  "disk": {
+    "total_gb": 852.07,
+    "free_gb": 324.46
+  },
+  "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU, 8151 MiB",
+  "gpu_xgboost": "available (xgboost 3.4.1, device=cuda)"
+}

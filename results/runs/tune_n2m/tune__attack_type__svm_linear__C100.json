@@ -1,0 +1,27 @@
+{
+  "key": "tune__attack_type__svm_linear__C100",
+  "status": "ok",
+  "stage": "tune",
+  "task": "attack_type",
+  "model": "svm_linear",
+  "sample_weight": null,
+  "params": {
+    "C": 100
+  },
+  "is_baseline": false,
+  "scaling": "quantile",
+  "n_train": 1190000,
+  "n_eval": 210000,
+  "fit_s": 375.43312810000134,
+  "predict_s": 1.2182176999995136,
+  "score": 0.6509477535440036,
+  "convergence_warnings": 0,
+  "accuracy": 0.8015571428571429,
+  "macro_precision": 0.6606098214890068,
+  "macro_recall": 0.676376117932849,
+  "macro_f1": 0.6509477535440036,
+  "weighted_precision": 0.8305495155123733,
+  "weighted_recall": 0.8015571428571429,
+  "weighted_f1": 0.8093485461270148,
+  "finished_at": "2026-10-20 15:59:18"
+}

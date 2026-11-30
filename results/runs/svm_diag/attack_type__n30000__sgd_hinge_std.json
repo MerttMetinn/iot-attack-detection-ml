@@ -1,0 +1,33 @@
+{
+  "key": "attack_type__n30000__sgd_hinge_std",
+  "status": "ok",
+  "task": "attack_type",
+  "variant": "sgd_hinge_std",
+  "description": "SGDClassifier(hinge), StandardScaler",
+  "n_train": 30000,
+  "n_eval": 21000,
+  "fit_s": 0.9837302999999338,
+  "predict_s": 0.012900700000045617,
+  "predict_ms_per_sample": 0.0006143190476212199,
+  "convergence_warnings": 0,
+  "max_iter": 1000,
+  "tol": 0.001,
+  "dual_param": "None",
+  "n_iter_max": 61,
+  "n_iter_mean": 61.0,
+  "n_problems_at_max_iter": 0,
+  "accuracy": 0.554047619047619,
+  "macro_precision": 0.5469924394108403,
+  "macro_recall": 0.5207983113968665,
+  "macro_f1": 0.5129323407180548,
+  "weighted_precision": 0.5861531893908641,
+  "weighted_recall": 0.554047619047619,
+  "weighted_f1": 0.5490723883082707,
+  "pipeline": [
+    "imputer",
+    "scaler",
+    "model"
+  ],
+  "n_jobs": 8,
+  "finished_at": "2026-10-19 18:56:23"
+}

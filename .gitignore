@@ -1,0 +1,33 @@
+IOT_intrusion_dataset/
+data/raw/
+data/interim/
+*.parquet
+*.npy
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+logs/*.log
+
+# Virtual environment
+.venv/
+venv/
+
+# Submission package (duplicates notebook/report) and assignment handout
+submission/
+assignment.pdf
+
+# HTML sources of the PDF reports (PDFs are tracked)
+report/*.html
+
+# Personal working notes
+ROADMAP.md
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Claude Code local settings
+.claude/settings.local.json

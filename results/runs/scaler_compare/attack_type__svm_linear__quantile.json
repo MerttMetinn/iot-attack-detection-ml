@@ -1,0 +1,29 @@
+{
+  "key": "attack_type__svm_linear__quantile",
+  "status": "ok",
+  "task": "attack_type",
+  "model_key": "svm_linear",
+  "model": "SVM linear (LinearSVC, OvR)",
+  "scaling": "quantile",
+  "n_train": 119000,
+  "n_eval": 21000,
+  "fit_s": 30.96352849999994,
+  "predict_s": 0.10292619999995622,
+  "predict_ms_per_sample": 0.0049012476190455345,
+  "selection_metric": "macro_f1",
+  "score": 0.6779526322629418,
+  "convergence_warnings": 0,
+  "accuracy": 0.7218095238095238,
+  "macro_precision": 0.6853547042154925,
+  "macro_recall": 0.6819933810266755,
+  "macro_f1": 0.6779526322629418,
+  "weighted_precision": 0.7319844487841182,
+  "weighted_recall": 0.7218095238095238,
+  "weighted_f1": 0.7216951932014503,
+  "pipeline": [
+    "imputer",
+    "scaler",
+    "model"
+  ],
+  "finished_at": "2026-10-20 08:22:40"
+}

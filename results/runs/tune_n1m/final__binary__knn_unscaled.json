@@ -1,0 +1,40 @@
+{
+  "key": "final__binary__knn_unscaled",
+  "status": "ok",
+  "stage": "final",
+  "tag": "n1m",
+  "task": "binary",
+  "model": "knn_unscaled",
+  "label": "KNN (no scaling, reference)",
+  "scaling": "none",
+  "params": {
+    "n_neighbors": 11,
+    "metric": "manhattan",
+    "weights": "distance"
+  },
+  "n_configs": 16,
+  "n_configs_failed": 0,
+  "tuning_rows": 595000,
+  "val_rows": 105000,
+  "val_score_tuned": 0.9865530620908902,
+  "val_score_baseline": 0.984889363258126,
+  "baseline_params": {
+    "n_neighbors": 5,
+    "metric": "euclidean",
+    "weights": "uniform"
+  },
+  "n_train_final": 595000,
+  "n_test": 300000,
+  "fit_s": 1.7184309999993275,
+  "predict_s": 695.4513063999984,
+  "predict_ms_per_sample": 2.3181710213333284,
+  "refit_on_full_train": false,
+  "accuracy": 0.9895833333333334,
+  "precision": 0.9899681157166187,
+  "recall": 0.9994606551333343,
+  "f1": 0.9946917386466906,
+  "balanced_f1_macro": 0.8590103226212646,
+  "roc_auc": 0.9717915946508165,
+  "pr_auc": 0.9986696791046251,
+  "finished_at": "2026-10-20 12:22:17"
+}

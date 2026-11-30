@@ -1,0 +1,42 @@
+{
+  "key": "final__binary__xgb",
+  "status": "ok",
+  "stage": "final",
+  "tag": "n1m",
+  "task": "binary",
+  "model": "xgb",
+  "label": "XGBoost (GPU)",
+  "scaling": "none",
+  "params": {
+    "n_estimators": 500,
+    "max_depth": 6,
+    "learning_rate": 0.1,
+    "reg_lambda": 10
+  },
+  "n_configs": 16,
+  "n_configs_failed": 0,
+  "tuning_rows": 300000,
+  "val_rows": 105000,
+  "val_score_tuned": 0.9935835058064579,
+  "val_score_baseline": 0.9933154485763832,
+  "baseline_params": {
+    "n_estimators": 200,
+    "max_depth": 6,
+    "learning_rate": 0.3,
+    "reg_lambda": 1
+  },
+  "n_train_final": 595000,
+  "n_test": 300000,
+  "fit_s": 4.690923699999985,
+  "predict_s": 0.2501787000001059,
+  "predict_ms_per_sample": 0.000833929000000353,
+  "refit_on_full_train": true,
+  "accuracy": 0.99482,
+  "precision": 0.9950662253905905,
+  "recall": 0.9996518153392411,
+  "f1": 0.9973537495359696,
+  "balanced_f1_macro": 0.937754811101684,
+  "roc_auc": 0.9997218042781735,
+  "pr_auc": 0.9999933253693883,
+  "finished_at": "2026-10-20 10:49:04"
+}

@@ -1,0 +1,26 @@
+{
+  "key": "tune__binary__knn__k11_meuclidean_wuniform",
+  "status": "ok",
+  "stage": "tune",
+  "task": "binary",
+  "model": "knn",
+  "params": {
+    "n_neighbors": 11,
+    "metric": "euclidean",
+    "weights": "uniform"
+  },
+  "is_baseline": false,
+  "scaling": "quantile",
+  "n_train": 1190000,
+  "n_eval": 210000,
+  "fit_s": 10.01121879999846,
+  "predict_s": null,
+  "shared_neighbor_search_s": 164.21443780000118,
+  "score": 0.9853087587733854,
+  "accuracy": 0.9717523809523809,
+  "precision": 0.9830154180668116,
+  "recall": 0.9876128250702519,
+  "f1": 0.9853087587733854,
+  "balanced_f1_macro": 0.8098162583165411,
+  "finished_at": "2026-10-20 14:55:25"
+}

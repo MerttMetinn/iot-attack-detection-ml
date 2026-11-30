@@ -1,0 +1,28 @@
+{
+  "key": "tune__category__knn__k3_mmanhattan_wuniform",
+  "status": "ok",
+  "stage": "tune",
+  "task": "category",
+  "model": "knn",
+  "params": {
+    "n_neighbors": 3,
+    "metric": "manhattan",
+    "weights": "uniform"
+  },
+  "is_baseline": false,
+  "scaling": "quantile",
+  "n_train": 595000,
+  "n_eval": 105000,
+  "fit_s": 4.438634399999501,
+  "predict_s": null,
+  "shared_neighbor_search_s": 192.88376249999965,
+  "score": 0.6798785304764047,
+  "accuracy": 0.9273238095238096,
+  "macro_precision": 0.7150894922436064,
+  "macro_recall": 0.6762182330551945,
+  "macro_f1": 0.6798785304764047,
+  "weighted_precision": 0.9295996828948563,
+  "weighted_recall": 0.9273238095238096,
+  "weighted_f1": 0.9277105404149857,
+  "finished_at": "2026-10-20 09:35:28"
+}

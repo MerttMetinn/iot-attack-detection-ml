@@ -1,0 +1,28 @@
+{
+  "key": "tune__attack_type__dt__dNone_leaf1_critgini",
+  "status": "ok",
+  "stage": "tune",
+  "task": "attack_type",
+  "model": "dt",
+  "params": {
+    "max_depth": null,
+    "min_samples_leaf": 1,
+    "criterion": "gini"
+  },
+  "is_baseline": true,
+  "scaling": "none",
+  "n_train": 300000,
+  "n_eval": 105000,
+  "fit_s": 10.912393599999632,
+  "predict_s": 0.07476480000059382,
+  "score": 0.8613039390037355,
+  "convergence_warnings": 0,
+  "accuracy": 0.9302666666666667,
+  "macro_precision": 0.8605847384148104,
+  "macro_recall": 0.8622888208414773,
+  "macro_f1": 0.8613039390037355,
+  "weighted_precision": 0.9305352174686138,
+  "weighted_recall": 0.9302666666666667,
+  "weighted_f1": 0.9303741827722027,
+  "finished_at": "2026-10-20 10:02:30"
+}

@@ -1,0 +1,19 @@
+task,model_key,fit_s,predict_s,n_train,p_fit,p_predict,source
+binary,dt,1.348,0.008,119000,1.014258503491077,0.0,step7 baseline + step8 probe
+binary,rf,1.204,0.051,119000,0.7777298399558579,0.0596882531356655,step7 baseline + step8 probe
+binary,xgb,3.337,0.024,119000,1.0,0.0123592868955173,step7 baseline + step8 probe
+category,dt,1.999,0.01,119000,1.014258503491077,0.0,step7 baseline + step8 probe
+category,rf,1.471,0.052,119000,0.7777298399558579,0.0596882531356655,step7 baseline + step8 probe
+category,xgb,2.491,0.063,119000,1.0,0.0123592868955173,step7 baseline + step8 probe
+attack_type,dt,3.593,0.01,119000,1.014258503491077,0.0,step7 baseline + step8 probe
+attack_type,rf,2.378,0.144,119000,0.7777298399558579,0.0596882531356655,step7 baseline + step8 probe
+attack_type,xgb,10.466,0.365,119000,1.0,0.0123592868955173,step7 baseline + step8 probe
+attack_type,knn,1.0899222000000464,2.046121900000003,119000,1.050840426983937,0.843605783353499,scaler comparison + step8 probe
+binary,knn,0.8796694999996362,1.8338737000003675,119000,1.050840426983937,0.843605783353499,scaler comparison + step8 probe
+category,knn,0.8788171999999577,1.973722700000053,119000,1.050840426983937,0.843605783353499,scaler comparison + step8 probe
+attack_type,svm_linear,30.96352849999994,0.10292619999995622,119000,0.8746218712888733,0.007152981500737294,scaler comparison + svm diagnosis lsvc_quantile_primal_ovr8
+binary,svm_linear,9.06683189999967,0.08825359999991633,119000,0.8746218712888733,0.007152981500737294,scaler comparison + svm diagnosis lsvc_quantile_primal_ovr8
+category,svm_linear,11.601609899999971,0.10970880000002126,119000,0.8746218712888733,0.007152981500737294,scaler comparison + svm diagnosis lsvc_quantile_primal_ovr8
+attack_type,svm_rbf,3.572837199999981,20.077053999999976,20000,0.0,0.0,scaler comparison + svm diagnosis svc_rbf_log1p (fit capped)
+binary,svm_rbf,2.8206170999997084,4.662656799999695,20000,0.0,0.0,scaler comparison + svm diagnosis svc_rbf_log1p (fit capped)
+category,svm_rbf,3.6589312999999493,8.848175999999967,20000,0.0,0.0,scaler comparison + svm diagnosis svc_rbf_log1p (fit capped)

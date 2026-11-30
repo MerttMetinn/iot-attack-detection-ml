@@ -1,0 +1,12 @@
+{
+  "key": "knnnb__euclidean",
+  "status": "ok",
+  "metric": "euclidean",
+  "k_max": 11,
+  "fit_s": 4.668369199999688,
+  "neighbor_search_s": 32.151849400000174,
+  "n_train": 595000,
+  "n_eval": 105000,
+  "derivation_agreement_with_sklearn": {},
+  "finished_at": "2026-10-20 09:32:09"
+}

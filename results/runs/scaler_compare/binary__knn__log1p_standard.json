@@ -1,0 +1,28 @@
+{
+  "key": "binary__knn__log1p_standard",
+  "status": "ok",
+  "task": "binary",
+  "model_key": "knn",
+  "model": "KNN (k=5, euclidean)",
+  "scaling": "log1p_standard",
+  "n_train": 119000,
+  "n_eval": 21000,
+  "fit_s": 0.39682710000033694,
+  "predict_s": 1.8427244999998038,
+  "predict_ms_per_sample": 0.08774878571427637,
+  "selection_metric": "f1",
+  "score": 0.9863712128640063,
+  "convergence_warnings": 0,
+  "accuracy": 0.9735238095238096,
+  "precision": 0.9829978503029119,
+  "recall": 0.9897678079496262,
+  "f1": 0.9863712128640063,
+  "balanced_f1_macro": 0.7622885964652257,
+  "pipeline": [
+    "imputer",
+    "log1p",
+    "scaler",
+    "model"
+  ],
+  "finished_at": "2026-10-19 19:47:34"
+}

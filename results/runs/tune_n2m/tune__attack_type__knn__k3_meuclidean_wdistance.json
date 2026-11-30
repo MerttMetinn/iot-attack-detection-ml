@@ -1,0 +1,28 @@
+{
+  "key": "tune__attack_type__knn__k3_meuclidean_wdistance",
+  "status": "ok",
+  "stage": "tune",
+  "task": "attack_type",
+  "model": "knn",
+  "params": {
+    "n_neighbors": 3,
+    "metric": "euclidean",
+    "weights": "distance"
+  },
+  "is_baseline": false,
+  "scaling": "quantile",
+  "n_train": 1190000,
+  "n_eval": 210000,
+  "fit_s": 10.01121879999846,
+  "predict_s": null,
+  "shared_neighbor_search_s": 164.21443780000118,
+  "score": 0.7529019207759555,
+  "accuracy": 0.8857095238095238,
+  "macro_precision": 0.7593808685184409,
+  "macro_recall": 0.7483341081737759,
+  "macro_f1": 0.7529019207759555,
+  "weighted_precision": 0.8849220323215972,
+  "weighted_recall": 0.8857095238095238,
+  "weighted_f1": 0.8850045607535698,
+  "finished_at": "2026-10-20 14:55:25"
+}

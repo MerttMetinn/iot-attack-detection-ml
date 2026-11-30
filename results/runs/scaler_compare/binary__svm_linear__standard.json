@@ -1,0 +1,27 @@
+{
+  "key": "binary__svm_linear__standard",
+  "status": "ok",
+  "task": "binary",
+  "model_key": "svm_linear",
+  "model": "SVM linear (LinearSVC, OvR)",
+  "scaling": "standard",
+  "n_train": 119000,
+  "n_eval": 21000,
+  "fit_s": 9.147170499999902,
+  "predict_s": 0.010420400000384689,
+  "predict_ms_per_sample": 0.0004962095238278423,
+  "selection_metric": "f1",
+  "score": 0.9128232471340976,
+  "convergence_warnings": 0,
+  "accuracy": 0.8442857142857143,
+  "precision": 0.9963915725759516,
+  "recall": 0.8421881149153877,
+  "f1": 0.9128232471340976,
+  "balanced_f1_macro": 0.5922690845915477,
+  "pipeline": [
+    "imputer",
+    "scaler",
+    "model"
+  ],
+  "finished_at": "2026-10-19 19:49:47"
+}

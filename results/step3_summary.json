@@ -1,0 +1,39 @@
+{
+  "conflict_policy": {
+    "conflict_policy": "majority"
+  },
+  "nan_inf": {
+    "n_nan_cells": 0,
+    "n_posinf_cells": 0,
+    "n_neginf_cells": 0,
+    "n_rows_removed": 0,
+    "note": "Step 1 counted zero NaN and zero +/-inf cells in both partitions, so no imputation or row removal was needed."
+  },
+  "train": {
+    "n_rows": 32688174,
+    "n_unique_feature_vectors": 32688154,
+    "n_duplicate_rows_feature_only": 20,
+    "n_duplicate_rows_full_row": 20,
+    "n_conflict_groups": 0,
+    "n_conflict_rows": 0,
+    "n_hash_collision_groups": 0
+  },
+  "test": {
+    "n_rows": 13998405,
+    "n_overlapping_train": 11,
+    "pct_overlapping_train": 7.858038112199212e-05,
+    "n_unique_feature_vectors": 13998402,
+    "n_internal_duplicate_rows": 3
+  },
+  "train_rows_kept": 32688154,
+  "test_rows_kept": 13998391,
+  "exact_recheck": {
+    "groups_checked": 20,
+    "mismatches": 0
+  },
+  "classes_with_zero_rows_after": {
+    "train": [],
+    "test": []
+  },
+  "elapsed_s": 130.8
+}

@@ -1,0 +1,13 @@
+task,model,config,n_train,n_eval,fit_s,predict_s,predict_ms_per_sample,accuracy,precision,recall,f1,balanced_f1_macro,roc_auc,pr_auc,notes,model_key,scaled,family,macro_precision,macro_recall,macro_f1,weighted_precision,weighted_recall,weighted_f1
+binary,KNN (no scaling),baseline,119000,21000,0.28,1.187,0.05652,0.976095,0.981681,0.993851,0.987729,0.764011,0.870992,0.991695,,knn_unscaled,False,KNN,,,,,,
+binary,KNN (StandardScaler),baseline,119000,21000,0.343,1.083,0.05155,0.970952,0.979011,0.991244,0.985089,0.712728,0.848759,0.990309,,knn,True,KNN,,,,,,
+binary,SVM RBF (no scaling),baseline,20000,21000,5.259,9.116,0.4341,0.671952,1.0,0.661108,0.795984,0.479615,,,"train subsample 20,000 rows",svm_rbf_unscaled,False,SVM RBF,,,,,,
+binary,SVM RBF (StandardScaler),baseline,20000,21000,3.456,6.49,0.30904,0.861286,0.996862,0.859406,0.923044,0.610304,,,"train subsample 20,000 rows",svm_rbf,True,SVM RBF,,,,,,
+category,KNN (no scaling),baseline,119000,21000,0.277,1.123,0.05349,0.91119,,,,,,,,knn_unscaled,False,KNN,0.807358,0.704577,0.736264,0.911651,0.91119,0.909586
+category,KNN (StandardScaler),baseline,119000,21000,0.346,1.044,0.04974,0.883857,,,,,,,,knn,True,KNN,0.697709,0.614201,0.626965,0.881182,0.883857,0.879774
+category,SVM RBF (no scaling),baseline,20000,21000,6.892,14.591,0.6948,0.722286,,,,,,,"train subsample 20,000 rows",svm_rbf_unscaled,False,SVM RBF,0.363211,0.425475,0.360352,0.701498,0.722286,0.708382
+category,SVM RBF (StandardScaler),baseline,20000,21000,3.946,9.646,0.45931,0.810095,,,,,,,"train subsample 20,000 rows",svm_rbf,True,SVM RBF,0.601469,0.694115,0.582268,0.884392,0.810095,0.833105
+attack_type,KNN (no scaling),baseline,119000,21000,0.268,1.027,0.04892,0.809286,,,,,,,,knn_unscaled,False,KNN,0.783077,0.77204,0.773984,0.815652,0.809286,0.810173
+attack_type,KNN (StandardScaler),baseline,119000,21000,0.367,1.036,0.04935,0.725905,,,,,,,,knn,True,KNN,0.69089,0.682679,0.682568,0.732442,0.725905,0.726076
+attack_type,SVM RBF (no scaling),baseline,20000,21000,13.909,35.92,1.71047,0.052619,,,,,,,"train subsample 20,000 rows",svm_rbf_unscaled,False,SVM RBF,0.054668,0.058582,0.011997,0.058558,0.052619,0.011373
+attack_type,SVM RBF (StandardScaler),baseline,20000,21000,4.191,24.639,1.17327,0.611429,,,,,,,"train subsample 20,000 rows",svm_rbf,True,SVM RBF,0.622628,0.590602,0.565967,0.662401,0.611429,0.599488

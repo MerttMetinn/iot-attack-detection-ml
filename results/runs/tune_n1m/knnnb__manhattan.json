@@ -1,0 +1,12 @@
+{
+  "key": "knnnb__manhattan",
+  "status": "ok",
+  "metric": "manhattan",
+  "k_max": 11,
+  "fit_s": 4.438634399999501,
+  "neighbor_search_s": 192.88376249999965,
+  "n_train": 595000,
+  "n_eval": 105000,
+  "derivation_agreement_with_sklearn": {},
+  "finished_at": "2026-10-20 09:35:28"
+}

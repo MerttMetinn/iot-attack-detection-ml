@@ -1,0 +1,27 @@
+{
+  "key": "tune__category__svm_linear__C10",
+  "status": "ok",
+  "stage": "tune",
+  "task": "category",
+  "model": "svm_linear",
+  "sample_weight": null,
+  "params": {
+    "C": 10
+  },
+  "is_baseline": false,
+  "scaling": "quantile",
+  "n_train": 1190000,
+  "n_eval": 210000,
+  "fit_s": 103.3311958000013,
+  "predict_s": 0.922277400000894,
+  "score": 0.5786506741032351,
+  "convergence_warnings": 0,
+  "accuracy": 0.8917666666666667,
+  "macro_precision": 0.5792784980375509,
+  "macro_recall": 0.6732310325955476,
+  "macro_f1": 0.5786506741032351,
+  "weighted_precision": 0.9075147070549398,
+  "weighted_recall": 0.8917666666666667,
+  "weighted_f1": 0.8982055234637744,
+  "finished_at": "2026-10-20 15:25:37"
+}

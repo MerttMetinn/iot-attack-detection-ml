@@ -1,0 +1,40 @@
+{
+  "key": "final__attack_type__dt",
+  "status": "ok",
+  "stage": "final",
+  "tag": "n1m",
+  "task": "attack_type",
+  "model": "dt",
+  "label": "Decision Tree",
+  "scaling": "none",
+  "params": {
+    "max_depth": 32,
+    "min_samples_leaf": 1,
+    "criterion": "entropy"
+  },
+  "n_configs": 30,
+  "n_configs_failed": 0,
+  "tuning_rows": 300000,
+  "val_rows": 105000,
+  "val_score_tuned": 0.8617416838140264,
+  "val_score_baseline": 0.8613039390037355,
+  "baseline_params": {
+    "max_depth": null,
+    "min_samples_leaf": 1,
+    "criterion": "gini"
+  },
+  "n_train_final": 595000,
+  "n_test": 300000,
+  "fit_s": 24.137365700000373,
+  "predict_s": 0.14175430000068445,
+  "predict_ms_per_sample": 0.00047251433333561486,
+  "refit_on_full_train": true,
+  "accuracy": 0.9906233333333333,
+  "macro_precision": 0.8065537959195931,
+  "macro_recall": 0.8769075497000219,
+  "macro_f1": 0.8308519736125367,
+  "weighted_precision": 0.9927710029420174,
+  "weighted_recall": 0.9906233333333333,
+  "weighted_f1": 0.9913036823092916,
+  "finished_at": "2026-10-20 10:48:57"
+}

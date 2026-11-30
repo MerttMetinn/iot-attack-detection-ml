@@ -1,0 +1,26 @@
+{
+  "key": "tune__binary__knn__k3_meuclidean_wdistance",
+  "status": "ok",
+  "stage": "tune",
+  "task": "binary",
+  "model": "knn",
+  "params": {
+    "n_neighbors": 3,
+    "metric": "euclidean",
+    "weights": "distance"
+  },
+  "is_baseline": false,
+  "scaling": "quantile",
+  "n_train": 595000,
+  "n_eval": 105000,
+  "fit_s": 4.668369199999688,
+  "predict_s": null,
+  "shared_neighbor_search_s": 32.151849400000174,
+  "score": 0.9846310563429035,
+  "accuracy": 0.9704,
+  "precision": 0.9838137494194492,
+  "recall": 0.985449722356947,
+  "f1": 0.9846310563429035,
+  "balanced_f1_macro": 0.7924184352977702,
+  "finished_at": "2026-10-20 09:32:08"
+}

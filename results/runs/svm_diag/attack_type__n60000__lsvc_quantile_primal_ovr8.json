@@ -1,0 +1,33 @@
+{
+  "key": "attack_type__n60000__lsvc_quantile_primal_ovr8",
+  "status": "ok",
+  "task": "attack_type",
+  "variant": "lsvc_quantile_primal_ovr8",
+  "description": "LinearSVC, QuantileTransformer, dual=False, OvR n_jobs=8",
+  "n_train": 60000,
+  "n_eval": 21000,
+  "fit_s": 15.412110099999836,
+  "predict_s": 0.10826889999998457,
+  "predict_ms_per_sample": 0.00515566190476117,
+  "convergence_warnings": 0,
+  "max_iter": 5000,
+  "tol": 0.0001,
+  "dual_param": "False",
+  "n_iter_max": 67,
+  "n_iter_mean": 23.264705882352942,
+  "n_problems_at_max_iter": 0,
+  "accuracy": 0.7197619047619047,
+  "macro_precision": 0.6845205934190556,
+  "macro_recall": 0.6793481990127047,
+  "macro_f1": 0.6754294652052174,
+  "weighted_precision": 0.732244931871369,
+  "weighted_recall": 0.7197619047619047,
+  "weighted_f1": 0.7202404278459781,
+  "pipeline": [
+    "imputer",
+    "scaler",
+    "model"
+  ],
+  "n_jobs": 8,
+  "finished_at": "2026-10-19 19:10:36"
+}

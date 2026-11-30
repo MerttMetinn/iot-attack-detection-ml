@@ -1,0 +1,141 @@
+{
+  "mapping": {
+    "backdoor_malware": {
+      "attack_step": "persistence",
+      "attack_flag": "1"
+    },
+    "benign": {
+      "attack_step": "benign",
+      "attack_flag": "0"
+    },
+    "browserhijacking": {
+      "attack_step": "infection",
+      "attack_flag": "1"
+    },
+    "commandinjection": {
+      "attack_step": "infection",
+      "attack_flag": "1"
+    },
+    "ddos-ack_fragmentation": {
+      "attack_step": "action",
+      "attack_flag": "1"
+    },
+    "ddos-http_flood": {
+      "attack_step": "action",
+      "attack_flag": "1"
+    },
+    "ddos-icmp_flood": {
+      "attack_step": "action",
+      "attack_flag": "1"
+    },
+    "ddos-icmp_fragmentation": {
+      "attack_step": "action",
+      "attack_flag": "1"
+    },
+    "ddos-pshack_flood": {
+      "attack_step": "action",
+      "attack_flag": "1"
+    },
+    "ddos-rstfinflood": {
+      "attack_step": "action",
+      "attack_flag": "1"
+    },
+    "ddos-slowloris": {
+      "attack_step": "action",
+      "attack_flag": "1"
+    },
+    "ddos-syn_flood": {
+      "attack_step": "action",
+      "attack_flag": "1"
+    },
+    "ddos-synonymousip_flood": {
+      "attack_step": "action",
+      "attack_flag": "1"
+    },
+    "ddos-tcp_flood": {
+      "attack_step": "action",
+      "attack_flag": "1"
+    },
+    "ddos-udp_flood": {
+      "attack_step": "action",
+      "attack_flag": "1"
+    },
+    "ddos-udp_fragmentation": {
+      "attack_step": "action",
+      "attack_flag": "1"
+    },
+    "dictionarybruteforce": {
+      "attack_step": "infection",
+      "attack_flag": "1"
+    },
+    "dns_spoofing": {
+      "attack_step": "infection",
+      "attack_flag": "1"
+    },
+    "dos-http_flood": {
+      "attack_step": "action",
+      "attack_flag": "1"
+    },
+    "dos-syn_flood": {
+      "attack_step": "action",
+      "attack_flag": "1"
+    },
+    "dos-tcp_flood": {
+      "attack_step": "action",
+      "attack_flag": "1"
+    },
+    "dos-udp_flood": {
+      "attack_step": "action",
+      "attack_flag": "1"
+    },
+    "mirai-greeth_flood": {
+      "attack_step": "action",
+      "attack_flag": "1"
+    },
+    "mirai-greip_flood": {
+      "attack_step": "action",
+      "attack_flag": "1"
+    },
+    "mirai-udpplain": {
+      "attack_step": "action",
+      "attack_flag": "1"
+    },
+    "mitm-arpspoofing": {
+      "attack_step": "infection",
+      "attack_flag": "1"
+    },
+    "recon-hostdiscovery": {
+      "attack_step": "reconnaissance",
+      "attack_flag": "1"
+    },
+    "recon-osscan": {
+      "attack_step": "reconnaissance",
+      "attack_flag": "1"
+    },
+    "recon-pingsweep": {
+      "attack_step": "reconnaissance",
+      "attack_flag": "1"
+    },
+    "recon-portscan": {
+      "attack_step": "reconnaissance",
+      "attack_flag": "1"
+    },
+    "sqlinjection": {
+      "attack_step": "infection",
+      "attack_flag": "1"
+    },
+    "uploading_attack": {
+      "attack_step": "infection",
+      "attack_flag": "1"
+    },
+    "vulnerabilityscan": {
+      "attack_step": "reconnaissance",
+      "attack_flag": "1"
+    },
+    "xss": {
+      "attack_step": "infection",
+      "attack_flag": "1"
+    }
+  },
+  "ambiguous": []
+}

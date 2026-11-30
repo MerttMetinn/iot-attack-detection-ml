@@ -1,0 +1,6 @@
+attack_step,train,val,test
+benign,22505,3971,7052
+reconnaissance,91014,16062,2307
+infection,65703,11597,3455
+persistence,1863,329,50
+action,413915,73041,287136

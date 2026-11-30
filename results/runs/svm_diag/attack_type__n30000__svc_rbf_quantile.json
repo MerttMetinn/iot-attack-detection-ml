@@ -1,0 +1,33 @@
+{
+  "key": "attack_type__n30000__svc_rbf_quantile",
+  "status": "ok",
+  "task": "attack_type",
+  "variant": "svc_rbf_quantile",
+  "description": "SVC RBF (OvO), QuantileTransformer - reference",
+  "n_train": 30000,
+  "n_eval": 21000,
+  "fit_s": 9.421309800000017,
+  "predict_s": 33.96238149999999,
+  "predict_ms_per_sample": 1.6172562619047615,
+  "convergence_warnings": 0,
+  "max_iter": -1,
+  "tol": 0.001,
+  "dual_param": "None",
+  "n_iter_max": 1576,
+  "n_iter_mean": 1576.0,
+  "n_problems_at_max_iter": 0,
+  "accuracy": 0.6265238095238095,
+  "macro_precision": 0.6179090771429196,
+  "macro_recall": 0.6022570641452049,
+  "macro_f1": 0.5915938336798918,
+  "weighted_precision": 0.658080833503224,
+  "weighted_recall": 0.6265238095238095,
+  "weighted_f1": 0.6269590527862304,
+  "pipeline": [
+    "imputer",
+    "scaler",
+    "model"
+  ],
+  "n_jobs": 8,
+  "finished_at": "2026-10-19 19:08:51"
+}

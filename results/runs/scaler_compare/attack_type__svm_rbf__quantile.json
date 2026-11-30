@@ -1,0 +1,29 @@
+{
+  "key": "attack_type__svm_rbf__quantile",
+  "status": "ok",
+  "task": "attack_type",
+  "model_key": "svm_rbf",
+  "model": "SVM RBF (SVC, OvO)",
+  "scaling": "quantile",
+  "n_train": 20000,
+  "n_eval": 21000,
+  "fit_s": 4.291577599999982,
+  "predict_s": 22.522692500000062,
+  "predict_ms_per_sample": 1.0725091666666697,
+  "selection_metric": "macro_f1",
+  "score": 0.5812996172188768,
+  "convergence_warnings": 0,
+  "accuracy": 0.6184761904761905,
+  "macro_precision": 0.6050506232301462,
+  "macro_recall": 0.5963882006500907,
+  "macro_f1": 0.5812996172188768,
+  "weighted_precision": 0.642752224918199,
+  "weighted_recall": 0.6184761904761905,
+  "weighted_f1": 0.6147093564678716,
+  "pipeline": [
+    "imputer",
+    "scaler",
+    "model"
+  ],
+  "finished_at": "2026-10-20 08:18:09"
+}

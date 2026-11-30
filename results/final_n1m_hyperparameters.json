@@ -1,0 +1,284 @@
+{
+  "attack_type/dt": {
+    "params": {
+      "max_depth": 32,
+      "min_samples_leaf": 1,
+      "criterion": "entropy"
+    },
+    "scaling": "none",
+    "baseline_params": {
+      "max_depth": null,
+      "min_samples_leaf": 1,
+      "criterion": "gini"
+    },
+    "random_state": 42
+  },
+  "attack_type/knn": {
+    "params": {
+      "n_neighbors": 5,
+      "metric": "manhattan",
+      "weights": "distance"
+    },
+    "scaling": "quantile",
+    "baseline_params": {
+      "n_neighbors": 5,
+      "metric": "euclidean",
+      "weights": "uniform"
+    },
+    "random_state": 42
+  },
+  "attack_type/knn_unscaled": {
+    "params": {
+      "n_neighbors": 5,
+      "metric": "manhattan",
+      "weights": "distance"
+    },
+    "scaling": "none",
+    "baseline_params": {
+      "n_neighbors": 5,
+      "metric": "euclidean",
+      "weights": "uniform"
+    },
+    "random_state": 42
+  },
+  "attack_type/rf": {
+    "params": {
+      "n_estimators": 300,
+      "max_depth": null,
+      "max_features": 0.5
+    },
+    "scaling": "none",
+    "baseline_params": {
+      "n_estimators": 100,
+      "max_depth": null,
+      "max_features": "sqrt"
+    },
+    "random_state": 42
+  },
+  "attack_type/svm_linear": {
+    "params": {
+      "C": 0.1
+    },
+    "scaling": "quantile",
+    "baseline_params": {
+      "C": 1
+    },
+    "random_state": 42
+  },
+  "attack_type/svm_rbf": {
+    "params": {
+      "C": 100,
+      "gamma": "scale"
+    },
+    "scaling": "log1p_standard",
+    "baseline_params": {
+      "C": 1,
+      "gamma": "scale"
+    },
+    "random_state": 42
+  },
+  "attack_type/xgb": {
+    "params": {
+      "n_estimators": 500,
+      "max_depth": 10,
+      "learning_rate": 0.1,
+      "reg_lambda": 1
+    },
+    "scaling": "none",
+    "baseline_params": {
+      "n_estimators": 200,
+      "max_depth": 6,
+      "learning_rate": 0.3,
+      "reg_lambda": 1
+    },
+    "random_state": 42
+  },
+  "binary/dt": {
+    "params": {
+      "max_depth": null,
+      "min_samples_leaf": 1,
+      "criterion": "entropy"
+    },
+    "scaling": "none",
+    "baseline_params": {
+      "max_depth": null,
+      "min_samples_leaf": 1,
+      "criterion": "gini"
+    },
+    "random_state": 42
+  },
+  "binary/knn": {
+    "params": {
+      "n_neighbors": 11,
+      "metric": "manhattan",
+      "weights": "distance"
+    },
+    "scaling": "quantile",
+    "baseline_params": {
+      "n_neighbors": 5,
+      "metric": "euclidean",
+      "weights": "uniform"
+    },
+    "random_state": 42
+  },
+  "binary/knn_unscaled": {
+    "params": {
+      "n_neighbors": 11,
+      "metric": "manhattan",
+      "weights": "distance"
+    },
+    "scaling": "none",
+    "baseline_params": {
+      "n_neighbors": 5,
+      "metric": "euclidean",
+      "weights": "uniform"
+    },
+    "random_state": 42
+  },
+  "binary/rf": {
+    "params": {
+      "n_estimators": 100,
+      "max_depth": null,
+      "max_features": 0.5
+    },
+    "scaling": "none",
+    "baseline_params": {
+      "n_estimators": 100,
+      "max_depth": null,
+      "max_features": "sqrt"
+    },
+    "random_state": 42
+  },
+  "binary/svm_linear": {
+    "params": {
+      "C": 1
+    },
+    "scaling": "quantile",
+    "baseline_params": {
+      "C": 1
+    },
+    "random_state": 42
+  },
+  "binary/svm_rbf": {
+    "params": {
+      "C": 10,
+      "gamma": 0.5
+    },
+    "scaling": "log1p_standard",
+    "baseline_params": {
+      "C": 1,
+      "gamma": "scale"
+    },
+    "random_state": 42
+  },
+  "binary/xgb": {
+    "params": {
+      "n_estimators": 500,
+      "max_depth": 10,
+      "learning_rate": 0.3,
+      "reg_lambda": 1
+    },
+    "scaling": "none",
+    "baseline_params": {
+      "n_estimators": 200,
+      "max_depth": 6,
+      "learning_rate": 0.3,
+      "reg_lambda": 1
+    },
+    "random_state": 42
+  },
+  "category/dt": {
+    "params": {
+      "max_depth": null,
+      "min_samples_leaf": 1,
+      "criterion": "entropy"
+    },
+    "scaling": "none",
+    "baseline_params": {
+      "max_depth": null,
+      "min_samples_leaf": 1,
+      "criterion": "gini"
+    },
+    "random_state": 42
+  },
+  "category/knn": {
+    "params": {
+      "n_neighbors": 7,
+      "metric": "manhattan",
+      "weights": "distance"
+    },
+    "scaling": "quantile",
+    "baseline_params": {
+      "n_neighbors": 5,
+      "metric": "euclidean",
+      "weights": "uniform"
+    },
+    "random_state": 42
+  },
+  "category/knn_unscaled": {
+    "params": {
+      "n_neighbors": 7,
+      "metric": "manhattan",
+      "weights": "distance"
+    },
+    "scaling": "none",
+    "baseline_params": {
+      "n_neighbors": 5,
+      "metric": "euclidean",
+      "weights": "uniform"
+    },
+    "random_state": 42
+  },
+  "category/rf": {
+    "params": {
+      "n_estimators": 300,
+      "max_depth": 30,
+      "max_features": 0.5
+    },
+    "scaling": "none",
+    "baseline_params": {
+      "n_estimators": 100,
+      "max_depth": null,
+      "max_features": "sqrt"
+    },
+    "random_state": 42
+  },
+  "category/svm_linear": {
+    "params": {
+      "C": 0.01
+    },
+    "scaling": "quantile",
+    "baseline_params": {
+      "C": 1
+    },
+    "random_state": 42
+  },
+  "category/svm_rbf": {
+    "params": {
+      "C": 10,
+      "gamma": "scale"
+    },
+    "scaling": "log1p_standard",
+    "baseline_params": {
+      "C": 1,
+      "gamma": "scale"
+    },
+    "random_state": 42
+  },
+  "category/xgb": {
+    "params": {
+      "n_estimators": 500,
+      "max_depth": 10,
+      "learning_rate": 0.3,
+      "reg_lambda": 1
+    },
+    "scaling": "none",
+    "baseline_params": {
+      "n_estimators": 200,
+      "max_depth": 6,
+      "learning_rate": 0.3,
+      "reg_lambda": 1
+    },
+    "random_state": 42
+  }
+}

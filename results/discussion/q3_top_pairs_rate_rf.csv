@@ -1,0 +1,16 @@
+true_class,predicted_class,records,share_of_true_class,true_category,predicted_category,same_category,model
+sqlinjection,recon-portscan,14,0.21212121212121213,infection,reconnaissance,False,Random Forest
+commandinjection,recon-hostdiscovery,12,0.17391304347826086,infection,reconnaissance,False,Random Forest
+uploading_attack,recon-hostdiscovery,7,0.14,infection,reconnaissance,False,Random Forest
+browserhijacking,recon-hostdiscovery,10,0.13333333333333333,infection,reconnaissance,False,Random Forest
+backdoor_malware,recon-hostdiscovery,6,0.12,persistence,reconnaissance,False,Random Forest
+xss,dns_spoofing,6,0.12,infection,infection,True,Random Forest
+recon-osscan,recon-portscan,136,0.1075098814229249,reconnaissance,reconnaissance,True,Random Forest
+commandinjection,dns_spoofing,7,0.10144927536231885,infection,infection,True,Random Forest
+recon-portscan,recon-osscan,106,0.10143540669856459,reconnaissance,reconnaissance,True,Random Forest
+backdoor_malware,recon-portscan,5,0.1,persistence,reconnaissance,False,Random Forest
+xss,recon-hostdiscovery,5,0.1,infection,reconnaissance,False,Random Forest
+recon-pingsweep,recon-osscan,5,0.1,reconnaissance,reconnaissance,True,Random Forest
+uploading_attack,dns_spoofing,4,0.08,infection,infection,True,Random Forest
+uploading_attack,recon-portscan,4,0.08,infection,reconnaissance,False,Random Forest
+sqlinjection,recon-hostdiscovery,5,0.07575757575757576,infection,reconnaissance,False,Random Forest

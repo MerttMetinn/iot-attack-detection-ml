@@ -1,0 +1,7 @@
+label,accuracy,precision,recall,f1
+KNN,0.9905,0.9912,0.9991,0.9951
+Decision Tree,0.9946,0.995,0.9995,0.9972
+"SVM (RBF SVC, OvO)",0.9864,0.9874,0.9988,0.9931
+"SVM (LinearSVC, OvR)",0.9866,0.9997,0.9866,0.9931
+Random Forest,0.995,0.9952,0.9997,0.9975
+XGBoost (GPU),0.9968,0.9974,0.9994,0.9984

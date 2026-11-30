@@ -1,0 +1,29 @@
+{
+  "key": "attack_type__svm_linear__standard",
+  "status": "ok",
+  "task": "attack_type",
+  "model_key": "svm_linear",
+  "model": "SVM linear (LinearSVC, OvR)",
+  "scaling": "standard",
+  "n_train": 119000,
+  "n_eval": 21000,
+  "fit_s": 107.07209719999992,
+  "predict_s": 0.02448750000007749,
+  "predict_ms_per_sample": 0.0011660714285751186,
+  "selection_metric": "macro_f1",
+  "score": 0.5352767007752499,
+  "convergence_warnings": 0,
+  "accuracy": 0.5695238095238095,
+  "macro_precision": 0.5561681147827461,
+  "macro_recall": 0.545244475698527,
+  "macro_f1": 0.5352767007752499,
+  "weighted_precision": 0.5926813322895985,
+  "weighted_recall": 0.5695238095238095,
+  "weighted_f1": 0.5683333158870839,
+  "pipeline": [
+    "imputer",
+    "scaler",
+    "model"
+  ],
+  "finished_at": "2026-10-20 08:21:07"
+}

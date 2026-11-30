@@ -1,0 +1,40 @@
+{
+  "key": "final__attack_type__dt",
+  "status": "ok",
+  "stage": "final",
+  "tag": "pilot",
+  "task": "attack_type",
+  "model": "dt",
+  "label": "Decision Tree",
+  "scaling": "none",
+  "params": {
+    "max_depth": null,
+    "min_samples_leaf": 1,
+    "criterion": "entropy"
+  },
+  "n_configs": 30,
+  "n_configs_failed": 0,
+  "tuning_rows": 119000,
+  "val_rows": 21000,
+  "val_score_tuned": 0.8688408095550567,
+  "val_score_baseline": 0.8682073513807369,
+  "baseline_params": {
+    "max_depth": null,
+    "min_samples_leaf": 1,
+    "criterion": "gini"
+  },
+  "n_train_final": 119000,
+  "n_test": 60000,
+  "fit_s": 5.2929346000000805,
+  "predict_s": 0.028465800000049057,
+  "predict_ms_per_sample": 0.0004744300000008176,
+  "refit_on_full_train": false,
+  "accuracy": 0.9877166666666667,
+  "macro_precision": 0.8337446692601733,
+  "macro_recall": 0.8816142911615288,
+  "macro_f1": 0.8508705875070216,
+  "weighted_precision": 0.990279626814042,
+  "weighted_recall": 0.9877166666666667,
+  "weighted_f1": 0.9884828684373674,
+  "finished_at": "2026-10-20 09:02:27"
+}

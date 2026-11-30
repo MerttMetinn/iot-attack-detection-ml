@@ -1,0 +1,29 @@
+{
+  "key": "category__knn__quantile",
+  "status": "ok",
+  "task": "category",
+  "model_key": "knn",
+  "model": "KNN (k=5, euclidean)",
+  "scaling": "quantile",
+  "n_train": 119000,
+  "n_eval": 21000,
+  "fit_s": 0.8788171999999577,
+  "predict_s": 1.973722700000053,
+  "predict_ms_per_sample": 0.09398679523809776,
+  "selection_metric": "macro_f1",
+  "score": 0.648498201975291,
+  "convergence_warnings": 0,
+  "accuracy": 0.8936190476190476,
+  "macro_precision": 0.7139363424512257,
+  "macro_recall": 0.6399759993352813,
+  "macro_f1": 0.648498201975291,
+  "weighted_precision": 0.8910557300761305,
+  "weighted_recall": 0.8936190476190476,
+  "weighted_f1": 0.8899782098108614,
+  "pipeline": [
+    "imputer",
+    "scaler",
+    "model"
+  ],
+  "finished_at": "2026-10-19 19:51:12"
+}

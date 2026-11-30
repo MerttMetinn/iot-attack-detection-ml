@@ -1,0 +1,40 @@
+{
+  "key": "final__category__rf",
+  "status": "ok",
+  "stage": "final",
+  "tag": "pilot",
+  "task": "category",
+  "model": "rf",
+  "label": "Random Forest",
+  "scaling": "none",
+  "params": {
+    "n_estimators": 300,
+    "max_depth": 30,
+    "max_features": 0.5
+  },
+  "n_configs": 12,
+  "n_configs_failed": 0,
+  "tuning_rows": 119000,
+  "val_rows": 21000,
+  "val_score_tuned": 0.8580420205967687,
+  "val_score_baseline": 0.8322035040985988,
+  "baseline_params": {
+    "n_estimators": 100,
+    "max_depth": null,
+    "max_features": "sqrt"
+  },
+  "n_train_final": 119000,
+  "n_test": 60000,
+  "fit_s": 19.50246960000004,
+  "predict_s": 0.14116439999997965,
+  "predict_ms_per_sample": 0.0023527399999996607,
+  "refit_on_full_train": false,
+  "accuracy": 0.9933833333333333,
+  "macro_precision": 0.8907057004704149,
+  "macro_recall": 0.8447229636093996,
+  "macro_f1": 0.8589769699921728,
+  "weighted_precision": 0.9941457532567364,
+  "weighted_recall": 0.9933833333333333,
+  "weighted_f1": 0.9934486772952975,
+  "finished_at": "2026-10-20 09:23:55"
+}

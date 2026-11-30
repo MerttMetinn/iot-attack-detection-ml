@@ -1,0 +1,41 @@
+{
+  "key": "final__attack_type__rf",
+  "status": "ok",
+  "stage": "final",
+  "tag": "n2m",
+  "task": "attack_type",
+  "model": "rf",
+  "label": "Random Forest",
+  "scaling": "none",
+  "params": {
+    "n_estimators": 300,
+    "max_depth": null,
+    "max_features": 0.5
+  },
+  "sample_weight": null,
+  "n_configs": 12,
+  "n_configs_failed": 0,
+  "tuning_rows": 300000,
+  "val_rows": 210000,
+  "val_score_tuned": 0.8956032344511408,
+  "val_score_baseline": 0.8497305870807631,
+  "baseline_params": {
+    "n_estimators": 100,
+    "max_depth": null,
+    "max_features": "sqrt"
+  },
+  "n_train_final": 1190000,
+  "n_test": 600000,
+  "fit_s": 581.8949054,
+  "predict_s": 7.363407900000311,
+  "predict_ms_per_sample": 0.012272346500000518,
+  "refit_on_full_train": true,
+  "accuracy": 0.9941783333333334,
+  "macro_precision": 0.9232611325903413,
+  "macro_recall": 0.8904614173852762,
+  "macro_f1": 0.9002126439917519,
+  "weighted_precision": 0.9951129164001342,
+  "weighted_recall": 0.9941783333333334,
+  "weighted_f1": 0.9944511218291219,
+  "finished_at": "2026-10-21 09:09:03"
+}

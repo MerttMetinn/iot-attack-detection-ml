@@ -1,0 +1,26 @@
+{
+  "key": "tune__binary__dt__d8_leaf20_critgini",
+  "status": "ok",
+  "stage": "tune",
+  "task": "binary",
+  "model": "dt",
+  "params": {
+    "max_depth": 8,
+    "min_samples_leaf": 20,
+    "criterion": "gini"
+  },
+  "is_baseline": false,
+  "scaling": "none",
+  "n_train": 119000,
+  "n_eval": 21000,
+  "fit_s": 1.7052204999999958,
+  "predict_s": 0.01056300000027477,
+  "score": 0.9652507689570147,
+  "convergence_warnings": 0,
+  "accuracy": 0.9349047619047619,
+  "precision": 0.9986849718583978,
+  "recall": 0.933982683982684,
+  "f1": 0.9652507689570147,
+  "balanced_f1_macro": 0.7257670605401383,
+  "finished_at": "2026-10-20 08:40:17"
+}

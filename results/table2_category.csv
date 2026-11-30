@@ -1,0 +1,7 @@
+label,accuracy,macro_precision,macro_recall,macro_f1,weighted_f1
+KNN,0.9883,0.6615,0.6749,0.6476,0.9889
+Decision Tree,0.994,0.7835,0.8525,0.8103,0.9942
+"SVM (RBF SVC, OvO)",0.9885,0.6248,0.671,0.6381,0.9891
+"SVM (LinearSVC, OvR)",0.9798,0.5417,0.693,0.5452,0.981
+Random Forest,0.9949,0.9022,0.8555,0.8647,0.9951
+XGBoost (GPU),0.9959,0.8963,0.8661,0.8751,0.996

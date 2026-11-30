@@ -1,0 +1,26 @@
+{
+  "key": "binary__svm_rbf__none",
+  "status": "ok",
+  "task": "binary",
+  "model_key": "svm_rbf",
+  "model": "SVM RBF (SVC, OvO)",
+  "scaling": "none",
+  "n_train": 20000,
+  "n_eval": 21000,
+  "fit_s": 4.50372440000001,
+  "predict_s": 8.054369299999962,
+  "predict_ms_per_sample": 0.38354139523809344,
+  "selection_metric": "f1",
+  "score": 0.7959842449729025,
+  "convergence_warnings": 0,
+  "accuracy": 0.671952380952381,
+  "precision": 1.0,
+  "recall": 0.6611078315623771,
+  "f1": 0.7959842449729025,
+  "balanced_f1_macro": 0.4796148602491137,
+  "pipeline": [
+    "imputer",
+    "model"
+  ],
+  "finished_at": "2026-10-19 19:48:10"
+}

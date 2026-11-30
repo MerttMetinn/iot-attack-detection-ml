@@ -1,0 +1,28 @@
+{
+  "key": "tune__category__svm_rbf__C1_gscale",
+  "status": "ok",
+  "stage": "tune",
+  "task": "category",
+  "model": "svm_rbf",
+  "sample_weight": null,
+  "params": {
+    "C": 1,
+    "gamma": "scale"
+  },
+  "is_baseline": true,
+  "scaling": "log1p_standard",
+  "n_train": 20000,
+  "n_eval": 210000,
+  "fit_s": 2.5084263000026112,
+  "predict_s": 76.14634360000127,
+  "score": 0.6121446569562076,
+  "convergence_warnings": 0,
+  "accuracy": 0.9017285714285714,
+  "macro_precision": 0.6076472004491649,
+  "macro_recall": 0.6721102498894265,
+  "macro_f1": 0.6121446569562076,
+  "weighted_precision": 0.9230383635721993,
+  "weighted_recall": 0.9017285714285714,
+  "weighted_f1": 0.9091674478053245,
+  "finished_at": "2026-10-20 16:04:55"
+}

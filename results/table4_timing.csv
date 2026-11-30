@@ -1,0 +1,19 @@
+task,label,fit_s,predict_s,predict_ms_per_sample
+attack_type,KNN,8.8286,2174.3626,3.6239
+attack_type,Decision Tree,49.0276,0.2795,0.0005
+attack_type,"SVM (RBF SVC, OvO)",3.1516,472.3167,0.7872
+attack_type,"SVM (LinearSVC, OvR)",390.8215,3.784,0.0063
+attack_type,Random Forest,581.8949,7.3634,0.0123
+attack_type,XGBoost (GPU),150.2544,3.7769,0.0063
+binary,KNN,8.9354,2792.8183,4.6547
+binary,Decision Tree,14.2772,0.6211,0.001
+binary,"SVM (RBF SVC, OvO)",3.8352,164.2744,0.2738
+binary,"SVM (LinearSVC, OvR)",63.9843,2.9258,0.0049
+binary,Random Forest,260.8797,1.1362,0.0019
+binary,XGBoost (GPU),13.4568,0.5112,0.0009
+category,KNN,8.8972,2633.4614,4.3891
+category,Decision Tree,25.8899,0.2394,0.0004
+category,"SVM (RBF SVC, OvO)",1.8398,120.045,0.2001
+category,"SVM (LinearSVC, OvR)",98.8051,2.6391,0.0044
+category,Random Forest,391.8575,2.0261,0.0034
+category,XGBoost (GPU),18.401,0.7947,0.0013

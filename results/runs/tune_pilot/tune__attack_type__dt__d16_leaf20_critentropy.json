@@ -1,0 +1,28 @@
+{
+  "key": "tune__attack_type__dt__d16_leaf20_critentropy",
+  "status": "ok",
+  "stage": "tune",
+  "task": "attack_type",
+  "model": "dt",
+  "params": {
+    "max_depth": 16,
+    "min_samples_leaf": 20,
+    "criterion": "entropy"
+  },
+  "is_baseline": false,
+  "scaling": "none",
+  "n_train": 119000,
+  "n_eval": 21000,
+  "fit_s": 7.486082299999907,
+  "predict_s": 0.012651699999878474,
+  "score": 0.8588316738771078,
+  "convergence_warnings": 0,
+  "accuracy": 0.8835714285714286,
+  "macro_precision": 0.8706545784296348,
+  "macro_recall": 0.8712510563364164,
+  "macro_f1": 0.8588316738771078,
+  "weighted_precision": 0.9106984144682643,
+  "weighted_recall": 0.8835714285714286,
+  "weighted_f1": 0.8919227514975088,
+  "finished_at": "2026-10-20 08:40:57"
+}

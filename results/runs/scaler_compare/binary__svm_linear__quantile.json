@@ -1,0 +1,27 @@
+{
+  "key": "binary__svm_linear__quantile",
+  "status": "ok",
+  "task": "binary",
+  "model_key": "svm_linear",
+  "model": "SVM linear (LinearSVC, OvR)",
+  "scaling": "quantile",
+  "n_train": 119000,
+  "n_eval": 21000,
+  "fit_s": 9.06683189999967,
+  "predict_s": 0.08825359999991633,
+  "predict_ms_per_sample": 0.004202552380948397,
+  "selection_metric": "f1",
+  "score": 0.9070073266954725,
+  "convergence_warnings": 0,
+  "accuracy": 0.835,
+  "precision": 0.9979330301777594,
+  "recall": 0.831267217630854,
+  "f1": 0.9070073266954725,
+  "balanced_f1_macro": 0.58792020692233,
+  "pipeline": [
+    "imputer",
+    "scaler",
+    "model"
+  ],
+  "finished_at": "2026-10-19 19:50:26"
+}

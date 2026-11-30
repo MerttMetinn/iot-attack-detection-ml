@@ -1,0 +1,28 @@
+{
+  "key": "tune__attack_type__rf__n300_d30_mf0.5",
+  "status": "ok",
+  "stage": "tune",
+  "task": "attack_type",
+  "model": "rf",
+  "params": {
+    "n_estimators": 300,
+    "max_depth": 30,
+    "max_features": 0.5
+  },
+  "is_baseline": false,
+  "scaling": "none",
+  "n_train": 300000,
+  "n_eval": 105000,
+  "fit_s": 121.37763910000103,
+  "predict_s": 1.3776815999990504,
+  "score": 0.8716517576252292,
+  "convergence_warnings": 0,
+  "accuracy": 0.9422571428571429,
+  "macro_precision": 0.8634889118168371,
+  "macro_recall": 0.8844835136817669,
+  "macro_f1": 0.8716517576252292,
+  "weighted_precision": 0.9458050975312099,
+  "weighted_recall": 0.9422571428571429,
+  "weighted_f1": 0.9433294326516389,
+  "finished_at": "2026-10-20 10:31:29"
+}

@@ -1,0 +1,30 @@
+{
+  "key": "attack_type__svm_rbf__log1p_standard",
+  "status": "ok",
+  "task": "attack_type",
+  "model_key": "svm_rbf",
+  "model": "SVM RBF (SVC, OvO)",
+  "scaling": "log1p_standard",
+  "n_train": 20000,
+  "n_eval": 21000,
+  "fit_s": 3.572837199999981,
+  "predict_s": 20.077053999999976,
+  "predict_ms_per_sample": 0.9560501904761892,
+  "selection_metric": "macro_f1",
+  "score": 0.6277811773398517,
+  "convergence_warnings": 0,
+  "accuracy": 0.661,
+  "macro_precision": 0.6673075709317688,
+  "macro_recall": 0.6370671363495021,
+  "macro_f1": 0.6277811773398517,
+  "weighted_precision": 0.7105250805377429,
+  "weighted_recall": 0.661,
+  "weighted_f1": 0.6651537889860993,
+  "pipeline": [
+    "imputer",
+    "log1p",
+    "scaler",
+    "model"
+  ],
+  "finished_at": "2026-10-20 08:17:34"
+}

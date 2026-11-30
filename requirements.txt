@@ -1,0 +1,34 @@
+# AI for Cybersecurity - IoT Network Attack Detection
+# Exact versions of the project virtual environment used for the submitted run.
+#
+#   python -m venv .venv
+#   .venv/Scripts/python.exe -m pip install -r requirements.txt     (Windows)
+#   .venv/bin/python -m pip install -r requirements.txt             (Linux/macOS)
+#
+# Interpreter: CPython 3.14.3 (win32, AMD64)
+# XGBoost runs on the GPU via device="cuda" (CUDA build ships with the wheel).
+
+# --- core data stack ---
+pandas==3.0.6
+numpy==2.5.4
+pyarrow==26.0.0
+scipy==1.18.1
+
+# --- modelling ---
+scikit-learn==1.9.1
+xgboost==3.4.1
+imbalanced-learn==0.14.2
+joblib==1.6.0
+
+# --- plotting / reporting ---
+matplotlib==3.11.2
+seaborn==0.13.2
+
+# --- notebook ---
+jupyter==1.1.1
+notebook==7.6.3
+ipykernel==7.4.0
+
+# --- utilities ---
+tqdm==4.70.1
+psutil==7.2.2

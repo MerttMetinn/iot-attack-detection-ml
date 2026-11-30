@@ -1,0 +1,19 @@
+{
+  "key": "knnnb__manhattan",
+  "status": "ok",
+  "metric": "manhattan",
+  "k_max": 11,
+  "fit_s": 0.8891343999998753,
+  "neighbor_search_s": 9.967091900000014,
+  "n_train": 119000,
+  "n_eval": 21000,
+  "derivation_agreement_with_sklearn": {
+    "binary_k5_uniform": 1.0,
+    "binary_k5_distance": 1.0,
+    "category_k5_uniform": 1.0,
+    "category_k5_distance": 1.0,
+    "attack_type_k5_uniform": 1.0,
+    "attack_type_k5_distance": 1.0
+  },
+  "finished_at": "2026-10-20 08:36:23"
+}

@@ -1,0 +1,30 @@
+{
+  "key": "tune__attack_type__xgb__n500_d6_lr0.3_l21",
+  "status": "ok",
+  "stage": "tune",
+  "task": "attack_type",
+  "model": "xgb",
+  "sample_weight": "balanced",
+  "params": {
+    "n_estimators": 500,
+    "max_depth": 6,
+    "learning_rate": 0.3,
+    "reg_lambda": 1
+  },
+  "is_baseline": false,
+  "scaling": "none",
+  "n_train": 119000,
+  "n_eval": 21000,
+  "fit_s": 22.31958990000203,
+  "predict_s": 0.9542036999991979,
+  "score": 0.8881646294590437,
+  "convergence_warnings": 0,
+  "accuracy": 0.9060952380952381,
+  "macro_precision": 0.8893560361890245,
+  "macro_recall": 0.8875042892760688,
+  "macro_f1": 0.8881646294590437,
+  "weighted_precision": 0.906939476793061,
+  "weighted_recall": 0.9060952380952381,
+  "weighted_f1": 0.9063101546979845,
+  "finished_at": "2026-10-20 13:06:41"
+}

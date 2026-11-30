@@ -1,0 +1,33 @@
+{
+  "key": "attack_type__n30000__sgd_hinge_quantile",
+  "status": "ok",
+  "task": "attack_type",
+  "variant": "sgd_hinge_quantile",
+  "description": "SGDClassifier(hinge), QuantileTransformer",
+  "n_train": 30000,
+  "n_eval": 21000,
+  "fit_s": 1.1240858999999546,
+  "predict_s": 0.09170599999993101,
+  "predict_ms_per_sample": 0.0043669523809490955,
+  "convergence_warnings": 0,
+  "max_iter": 1000,
+  "tol": 0.001,
+  "dual_param": "None",
+  "n_iter_max": 124,
+  "n_iter_mean": 124.0,
+  "n_problems_at_max_iter": 0,
+  "accuracy": 0.6576666666666666,
+  "macro_precision": 0.7188284654787638,
+  "macro_recall": 0.6291767851315009,
+  "macro_f1": 0.6077742602978246,
+  "weighted_precision": 0.7478170734819418,
+  "weighted_recall": 0.6576666666666666,
+  "weighted_f1": 0.6405691560845733,
+  "pipeline": [
+    "imputer",
+    "scaler",
+    "model"
+  ],
+  "n_jobs": 8,
+  "finished_at": "2026-10-19 19:04:10"
+}

@@ -1,0 +1,28 @@
+{
+  "key": "tune__category__rf__n100_dNone_mf0.5",
+  "status": "ok",
+  "stage": "tune",
+  "task": "category",
+  "model": "rf",
+  "params": {
+    "n_estimators": 100,
+    "max_depth": null,
+    "max_features": 0.5
+  },
+  "is_baseline": false,
+  "scaling": "none",
+  "n_train": 119000,
+  "n_eval": 21000,
+  "fit_s": 8.512609500000053,
+  "predict_s": 0.05454540000027919,
+  "score": 0.8564025713391803,
+  "convergence_warnings": 0,
+  "accuracy": 0.956047619047619,
+  "macro_precision": 0.9219780702994502,
+  "macro_recall": 0.8189639236135202,
+  "macro_f1": 0.8564025713391803,
+  "weighted_precision": 0.9575848259930738,
+  "weighted_recall": 0.956047619047619,
+  "weighted_f1": 0.9548414306469606,
+  "finished_at": "2026-10-20 08:45:56"
+}

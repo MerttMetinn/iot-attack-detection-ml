@@ -1,0 +1,6 @@
+,benign,reconnaissance,infection,persistence,action
+benign,934,206,246,16,1
+reconnaissance,40,326,119,15,2
+infection,92,107,682,41,0
+persistence,1,8,33,8,0
+action,0,68,15,0,57040

@@ -1,0 +1,16 @@
+true_class,predicted_class,count,share_of_true_class
+dos-syn_flood,ddos-syn_flood,4910,0.18818749760453796
+mirai-greeth_flood,mirai-greip_flood,2641,0.2067804572502349
+ddos-synonymousip_flood,ddos-syn_flood,2368,0.0512720580274981
+dos-udp_flood,ddos-udp_flood,1847,0.04321175397141052
+benign,mitm-arpspoofing,1793,0.12707299787384835
+ddos-syn_flood,ddos-synonymousip_flood,1749,0.033557819605134404
+benign,dns_spoofing,1231,0.08724309000708717
+dos-syn_flood,dos-http_flood,980,0.03756084473573263
+benign,recon-osscan,963,0.06824946846208363
+benign,browserhijacking,958,0.06789510985116938
+mitm-arpspoofing,benign,874,0.22137791286727457
+ddos-udp_flood,dos-udp_flood,712,0.010232090249335345
+ddos-syn_flood,dos-syn_flood,397,0.007617183752566242
+mirai-greip_flood,mirai-greeth_flood,391,0.040484572375232966
+benign,dictionarybruteforce,390,0.027639971651311126
